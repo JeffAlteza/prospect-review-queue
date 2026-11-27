@@ -10,7 +10,7 @@ Requirements: Node.js 20+ and [Claude Code](https://docs.claude.com/en/docs/clau
 
 ```bash
 brew install node            # if Node isn't installed
-git clone <repo-url> deacon-trial && cd deacon-trial
+git clone https://github.com/JeffAlteza/prospect-review-queue.git && cd prospect-review-queue
 npm install
 npm run dev                  # review queue at http://localhost:3000
 open http://localhost:3000
