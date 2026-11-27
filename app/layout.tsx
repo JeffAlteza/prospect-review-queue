@@ -28,8 +28,16 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${newsreader.variable} ${archivo.variable} ${geistMono.variable} h-full antialiased`}>
-      <body className="flex min-h-full flex-col">{children}</body>
+    // suppressHydrationWarning: browser extensions (Grammarly, ColorZilla, Dark Reader, etc.) add attributes
+    // to <html>/<body> before React hydrates. This only ignores attribute diffs on these two elements, not children.
+    <html
+      lang="en"
+      className={`${newsreader.variable} ${archivo.variable} ${geistMono.variable} h-full antialiased`}
+      suppressHydrationWarning
+    >
+      <body className="flex min-h-full flex-col" suppressHydrationWarning>
+        {children}
+      </body>
     </html>
   );
 }

@@ -1,0 +1,159 @@
+{
+  "slug": "andrew-jones-resolve-pain-solutions",
+  "created_at": "2026-11-27T19:59:14+08:00",
+  "input": "Atlanta healthcare services",
+  "model": "claude-sonnet-5-5 (Claude Code)",
+
+  "person": {
+    "name": "Andrew Jones",
+    "title": "Chief Executive Officer, Resolve Pain Solutions",
+    "location": null,
+    "linkedin_url": null,
+    "persona_fit": "As CEO of a PE-backed platform that added three practices in 2026, he decides how physician partners and practice leaders plan the year together. A 2027 kickoff or leadership offsite that brings independent practices onto one plan is his call."
+  },
+
+  "company": {
+    "name": "Resolve Pain Solutions",
+    "website": "https://www.resolve-pain.com",
+    "hq": "Atlanta, GA",
+    "industry": "Healthcare services (interventional pain management; management services organization)",
+    "summary": "A management services organization that partners with interventional pain practices across the Southeast and gives them billing, marketing, finance and HR support. Acquired practices keep operating under their own names while Resolve supports their growth.",
+    "size_estimate": "Built In lists 125 employees (other aggregators say 11-50). Practices in six southern states as of March 2026, plus a third 2026 acquisition in November.",
+    "revenue_estimate": "Not public. Estimated $30M-$90M from the number of affiliated practices (see f13). Unconfirmed.",
+    "ownership": "Investor-backed: portfolio company of Compass Group Equity Partners (St. Louis private equity), reportedly since 2022."
+  },
+
+  "icp": {
+    "verdict": "fit",
+    "score": 90,
+    "criteria": [
+      { "criterion": "Atlanta, Georgia", "result": "pass", "evidence": "Built In lists the HQ as Atlanta, and the 2026 acquisition releases carry an Atlanta dateline.", "status": "verified", "fact_ids": ["f1", "f6"] },
+      { "criterion": "Revenue $20M-$100M", "result": "unclear", "evidence": "Revenue is not public. At least seven affiliated pain practices in six or more states suggest a mid-range figure, but headcount sources conflict (11-50 vs 125).", "status": "assumed", "fact_ids": ["f11", "f13", "f7"] },
+      { "criterion": "Founder-led or investor-backed", "result": "pass", "evidence": "Every 2026 release calls Resolve a portfolio company of Compass Group Equity Partners.", "status": "verified", "fact_ids": ["f3", "f4"] },
+      { "criterion": "Industry", "result": "pass", "evidence": "Healthcare services: an MSO for interventional pain management practices.", "status": "verified", "fact_ids": ["f2"] },
+      { "criterion": "Has a kickoff/offsite owner", "result": "pass", "evidence": "CEO Andrew Jones is named and quoted in all three 2026 acquisition releases.", "status": "verified", "fact_ids": ["f5", "f14"] }
+    ]
+  },
+
+  "signal": {
+    "post_id": "p2",
+    "why_now": "On November 18-19 Resolve announced Cahaba Pain and Spine Care, its third acquisition of 2026 after Baton Rouge in January and Aiken, SC in March. Each acquired practice keeps operating on its own, so heading into 2027 Andrew has new physician partners in several states who have never planned a year together. A hands-on kickoff session built around a shared problem, such as how referrals turn into scheduled patients, is the kind of work Deacon James does."
+  },
+
+  "posts": [
+    {
+      "id": "p1",
+      "url": null,
+      "date": "2026-11-20",
+      "excerpt": "Our third partnership of 2026: welcoming Dr. Thoma, Dr. Martin, Dr. Scruggs, Dr. Anderson and the whole Cahaba Pain and Spine Care team. Our model stays the same. Established practices keep running the way their patients know, and we build on their strengths so they can grow. Looking forward to planning 2027 together.",
+      "is_mock": true,
+      "decision": "comment",
+      "reason": "On-topic and recent, and it raises a real operating question (independence vs. shared standards) where a comment can add a point without pitching. MOCK: written from verified facts f8, f9 and f18 because no public post by Andrew Jones could be found or opened without signing in."
+    },
+    {
+      "id": "p2",
+      "url": "https://pulse2.com/resolve-pain-solutions-acquires-cahaba-pain-and-spine-care/",
+      "date": "2026-11-19",
+      "excerpt": "Resolve Pain Solutions has acquired Cahaba Pain and Spine Care, expanding its pain-management platform in Alabama. CEO Andrew Jones: \"We build on the strengths of established practices while creating new opportunities for growth.\"",
+      "is_mock": false,
+      "decision": "skip",
+      "reason": "A news write-up of a company press release, not a post he wrote. Commenting on a deal announcement would read as a sales move. Used as the dated signal and as the source for f8 and f18."
+    },
+    {
+      "id": "p3",
+      "url": "https://pulse2.com/resolve-pain-solutions-acquires-southcoast-spine-and-pain/",
+      "date": "2026-03-09",
+      "excerpt": "Resolve acquires Southcoast Spine and Pain in Aiken, SC, its entry into South Carolina and a footprint of six southern states. Jones: \"We are excited to continue to grow Resolve with additional partnerships.\"",
+      "is_mock": false,
+      "decision": "none",
+      "reason": "Real and public but eight months old, and a press write-up, not a post. Used as verified context (f7, f17)."
+    }
+  ],
+
+  "facts": [
+    { "id": "f1", "category": "company", "claim": "Headquartered in Atlanta, Georgia (Built In: \"HQ Atlanta\").", "source_url": "https://builtin.com/company/resolve-pain-solutions", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f2", "category": "company", "claim": "A healthcare management services organization that partners with interventional pain management practices and provides billing, marketing, finance and HR support.", "source_url": "https://builtin.com/company/resolve-pain-solutions", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f3", "category": "company", "claim": "Resolve is a portfolio company of Compass Group Equity Partners.", "source_url": "https://healthcaredive.com/press-release/20260113-resolve-pain-solutions-announces-acquisition-of-spine-diagnostic-pain-tre", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f4", "category": "company", "claim": "Compass Group Equity Partners launched its interventional pain management platform in September 2022 with an anchor investment in a Memphis practice.", "source_url": "https://businesswire.com/news/home/20220913006209/en/Compass-Group-Announces-Launch-of-Interventional-Pain-Management-Platform-with-Anchor-Investment-in-Leading-Memphis-Practice", "retrieved": "2026-11-27", "status": "assumed", "reasoning": "Seen only as a Business Wire headline in search results (not opened). Aggregators (Mergr, PrivateEquityInfo) say Compass acquired Resolve in 2022, but the release was not read to confirm this platform is Resolve.", "provider": "public-web" },
+    { "id": "f5", "category": "person", "claim": "Andrew Jones is Chief Executive Officer of Resolve Pain Solutions.", "source_url": "https://healthcaredive.com/press-release/20260113-resolve-pain-solutions-announces-acquisition-of-spine-diagnostic-pain-tre", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f6", "category": "growth", "claim": "Announced January 12, 2026 (Atlanta dateline): acquired Spine Diagnostic & Pain Treatment Center, a pain practice in the greater Baton Rouge, Louisiana area.", "source_url": "https://healthcaredive.com/press-release/20260113-resolve-pain-solutions-announces-acquisition-of-spine-diagnostic-pain-tre", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f7", "category": "growth", "claim": "March 9, 2026: acquired Southcoast Spine and Pain (Aiken, SC), its entry into South Carolina and a footprint of six southern states.", "source_url": "https://www.prnewswire.com/news-releases/resolve-pain-solutions-announces-acquisition-of-southcoast-spine-and-pain-territory-expands-to-south-carolina-302707311.html", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f8", "category": "signal", "claim": "November 2026: acquired Cahaba Pain and Spine Care (greater Birmingham, AL). Four physicians (Dr. R. Brian Thoma, Dr. T. Wade Martin, Dr. Taylor Scruggs, Dr. Sterling Anderson) join as partners.", "source_url": "https://pulse2.com/resolve-pain-solutions-acquires-cahaba-pain-and-spine-care/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f9", "category": "company", "claim": "Acquired practices keep operating separately: Spine Diagnostic runs independently of Louisiana Pain Specialists, and Cahaba runs separately from Alabama Anesthesiology & Pain Consultants.", "source_url": "https://pulse2.com/resolve-pain-solutions-acquires-cahaba-pain-and-spine-care/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f10", "category": "company", "claim": "Resolve has a Physician Advisory Board. Dr. Sean Graham (Jan 2026) and Dr. T. Wade Martin (Nov 2026) are joining it.", "source_url": "https://healthcaredive.com/press-release/20260113-resolve-pain-solutions-announces-acquisition-of-spine-diagnostic-pain-tre", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f11", "category": "company", "claim": "Built In lists 125 total employees and a hybrid workplace.", "source_url": "https://builtin.com/company/resolve-pain-solutions", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f12", "category": "growth", "claim": "Open roles include a Data and Analytics Engineer (Atlanta) and a Physician Liaison (Baton Rouge) to grow patient referrals.", "source_url": "https://builtin.com/company/resolve-pain-solutions/jobs", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f13", "category": "icp", "claim": "Annual revenue is roughly $30M-$90M, within the $20M-$100M range.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "No revenue is published and resolve-pain.com returned 403. At least seven named affiliated practices (Memphis anchor, Louisiana Pain Specialists, Spine Diagnostic, Advanced Pain Management, Southcoast, AAPC, Cahaba) across six-plus states, at a typical $5M-$15M per interventional pain practice, suggest this range. Datanyze's $2.9M / 14 employees looks like corporate-entity-only data. Confirm with an enrichment tool.", "provider": "public-web" },
+    { "id": "f14", "category": "event_ownership", "claim": "Andrew Jones would own or sign off on a 2027 leadership kickoff or physician-partner offsite.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "No public evidence of a specific event. As CEO of a PE-backed MSO that is the public voice of every acquisition, he would set the agenda for bringing independent practices onto one annual plan.", "provider": "public-web" },
+    { "id": "f15", "category": "person", "claim": "Jones became CEO sometime between 2024 and January 2026, so 2027 is one of his first full planning cycles.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "A 2024 industry article (via CB Insights/search results) quoted Eric Schnapp as CEO; one aggregator says Jones was appointed July 2025; he is named CEO in the January 2026 release. No official appointment release was found.", "provider": "public-web" },
+    { "id": "f16", "category": "contact", "claim": "No work email for Andrew Jones is published on the public pages checked (press releases list only a marketing contact, with the email obfuscated).", "source_url": null, "retrieved": "2026-11-27", "status": "unknown", "provider": "public-web" },
+    { "id": "f17", "category": "company", "claim": "After the Southcoast deal, Dr. Russell Daniel keeps his Aiken, SC practice and also treats patients in Evans, GA through Resolve's existing practice, Advanced Pain Management.", "source_url": "https://pulse2.com/resolve-pain-solutions-acquires-southcoast-spine-and-pain/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f18", "category": "signal", "claim": "Jones on Cahaba: \"We build on the strengths of established practices while creating new opportunities for growth.\"", "source_url": "https://pulse2.com/resolve-pain-solutions-acquires-cahaba-pain-and-spine-care/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" }
+  ],
+
+  "contact": {
+    "work_email": null,
+    "email_status": "not_found",
+    "email_source": null
+  },
+
+  "drafts": {
+    "comment": {
+      "post_id": "p1",
+      "text": "Keeping each practice independent protects what made it worth partnering with: its referral relationships and the way patients already know it. The hard part is usually picking the few things that should work the same everywhere, like intake or how referrals are tracked. With new partners in Louisiana, South Carolina and now Alabama this year, which shared practice has made the biggest difference so far?",
+      "uses_facts": ["f6", "f7", "f8", "f9"]
+    },
+    "dm": {
+      "text": "Andrew, thanks for connecting. Three partnerships this year (Baton Rouge in January, Aiken in March, Cahaba in November) means a lot of physician partners who run their own practices and have never planned a year together. When you bring practice leaders together for 2027, is the aim mostly agreeing on growth targets, or working through shared problems like referrals and reporting?",
+      "uses_facts": ["f6", "f7", "f8", "f9"]
+    },
+    "email": {
+      "subject": "2027 planning with three new practices",
+      "text": "Hi Andrew,\n\nI saw the Cahaba Pain and Spine Care news. With Spine Diagnostic in Baton Rouge and Southcoast in Aiken earlier this year, you now have several practices that run on their own but plan as one platform.\n\nI'm with Deacon James Growth Partners. We run hands-on working sessions at leadership offsites and kickoffs, built around a real business problem, and help teams follow through afterward.\n\nOne idea for a 2027 kickoff: have practice leaders and physician partners map how a referral becomes a scheduled patient in each market, then agree on the two or three steps that should work the same everywhere.\n\nWould a 20-minute call on that be useful?\n\n[Name]",
+      "uses_facts": ["f6", "f7", "f8", "f9"]
+    },
+    "email_vs_dm": "The DM is a peer question about his planning, with no mention of us. The email has to stand on its own with someone he has not met, so it says who Deacon James is in one sentence, offers one concrete session idea (referral-to-appointment mapping), and asks a simple yes/no. Both sit on one timeline: the email doesn't repeat the DM's question, and any reply or opt-out on either channel stops both.",
+    "nurture": [
+      {
+        "day": 4,
+        "channel": "linkedin",
+        "action": "Engage with a new post if one appears; otherwise send a short note",
+        "text": "Noticed you're hiring a physician liaison in Baton Rouge and a data and analytics engineer in Atlanta. Building referral growth and shared reporting at the same time sets up a useful 2027 conversation across the practices.",
+        "uses_facts": ["f12"]
+      },
+      {
+        "day": 8,
+        "channel": "email",
+        "action": "Short email (sends drafts.email; held until a work email is verified)",
+        "uses_facts": ["f6", "f7", "f8", "f9"]
+      },
+      {
+        "day": 15,
+        "channel": "linkedin",
+        "action": "Final short note",
+        "text": "Last note from me. If a working session for practice leaders or your Physician Advisory Board would help next year, I'm glad to share how other groups have run one. Either way, good luck with the 2027 plan.",
+        "uses_facts": ["f10"]
+      }
+    ],
+    "reply_plays": [
+      { "type": "interested", "next_step": "Offer two 20-minute slots next week and ask who else plans the 2027 kickoff.", "draft": "Glad it's useful. Would Tuesday at 10 or Thursday at 2 (ET) next week work for 20 minutes? If someone else plans the kickoff with you, they're welcome to join." },
+      { "type": "not_now", "next_step": "Ask when 2027 planning starts, set a reminder for then, and stop.", "draft": "Understood, thanks for saying so. When do you usually start planning the year? I'll check back then and not before." },
+      { "type": "wrong_person", "next_step": "Ask for the name of whoever runs practice-leader meetings or planning, then stop.", "draft": "Thanks, that helps. Who usually pulls together the practice leaders' planning meetings? I'll reach out to them directly." },
+      { "type": "question", "next_step": "Answer the question in two or three sentences, then offer one 20-minute call.", "draft": "Good question. [Direct answer in two or three sentences.] Happy to walk through an example in 20 minutes if that's easier." },
+      { "type": "opt_out", "next_step": "Acknowledge, mark as do-not-contact, and stop all steps on both channels.", "draft": "Understood, I won't reach out again." }
+    ]
+  },
+
+  "open_questions": [
+    "No public post by Andrew Jones was found. Tried: site:linkedin.com/posts with his name and the company, name + company + LinkedIn, and name + CEO searches. p1 is a MOCK. Before commenting, find a real post on his public LinkedIn or the Resolve company page and redo the comment.",
+    "LinkedIn profile not found and 'Andrew Jones' is a common name. Confirm the right profile (CEO, Resolve Pain Solutions) before the blank invite is sent. Location is unknown.",
+    "resolve-pain.com returned 403 to automated fetches, so the leadership page, location count and HQ address were not read. HQ comes from Built In and release datelines.",
+    "Revenue is an estimate (f13). Headcount sources conflict (Built In 125 vs Simplify 11-50 vs Datanyze 14). Confirm with Clay or Apollo.",
+    "CEO start date is unclear (f15): a 2024 article quoted Eric Schnapp as CEO, and one aggregator says Jones was appointed July 2025. A December 2025 PRWeb release ('Resolve appoints Dave Hawkins as CEO') is about Resolve.io, an IT company, not this one.",
+    "The 2022 Compass investment (f4) relies on a Business Wire headline and aggregators; the release was not opened.",
+    "No work email is published. An enrichment tool (Clay, Apollo) would need to verify one; until then the app holds the email step.",
+    "It is not confirmed whether Resolve holds an annual leadership or physician-partner meeting, or who plans it (f14).",
+    "The state count after Cahaba is unconfirmed: Alabama already had a Resolve practice, so it may still be six. Drafts avoid quoting a number.",
+    "No public opt-out or 'no contact' statement from Andrew Jones was found."
+  ]
+}

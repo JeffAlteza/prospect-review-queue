@@ -1,0 +1,179 @@
+{
+  "slug": "branden-jenkins-maxio",
+  "created_at": "2026-11-27T13:20:52Z",
+  "input": "Atlanta B2b software company",
+  "model": "claude-sonnet-5-5 (Claude Code)",
+
+  "person": {
+    "name": "Branden Jenkins",
+    "title": "Chief Executive Officer, Maxio",
+    "location": null,
+    "linkedin_url": null,
+    "persona_fit": "CEO of a roughly 250-person company with no CRO or COO on the leadership page, so company-wide kickoffs and leadership offsites are his call. In his May 2026 interview he describes his job as making sure the entire organization is working toward the same outcomes, which is what a kickoff is for."
+  },
+
+  "company": {
+    "name": "Maxio",
+    "website": "https://www.maxio.com",
+    "hq": "Atlanta, GA",
+    "industry": "B2B software (billing and revenue management)",
+    "summary": "Billing automation and revenue management platform for B2B SaaS and AI companies. It sits between the CRM and the general ledger and covers CPQ, billing, revenue recognition, payments, collections and SaaS metrics.",
+    "size_estimate": "About 230-260 employees (third-party directory and earlier press, assumed, see f7)",
+    "revenue_estimate": "Not public. Likely within $20M-$100M (assumed, see f8)",
+    "ownership": "Investor-backed: Battery Ventures formed Maxio in 2021 by combining Chargify and SaaSOptics and led a combined growth-equity investment of more than $150M."
+  },
+
+  "icp": {
+    "verdict": "fit",
+    "score": 100,
+    "criteria": [
+      { "criterion": "Atlanta, Georgia", "result": "pass", "evidence": "Maxio's own llms.txt lists HQ as Atlanta, Georgia, and its sales job posts say 'HQ in Atlanta'.", "status": "verified", "fact_ids": ["f1", "f2"] },
+      { "criterion": "Revenue $20M-$100M", "result": "pass", "evidence": "Not public. About 230-260 employees and 2,000+ customers point to this range.", "status": "assumed", "fact_ids": ["f6", "f7", "f8"] },
+      { "criterion": "Founder-led or investor-backed", "result": "pass", "evidence": "Battery Ventures formed the company and led a growth-equity investment of more than $150M.", "status": "verified", "fact_ids": ["f4", "f5"] },
+      { "criterion": "Industry", "result": "pass", "evidence": "B2B software: billing and revenue management for SaaS and AI companies.", "status": "verified", "fact_ids": ["f3"] },
+      { "criterion": "Has a kickoff/offsite owner", "result": "pass", "evidence": "CEO Branden Jenkins (since March 2025) and a Head of Sales, Monica Lee, are named on the company site.", "status": "verified", "fact_ids": ["f9", "f14"] }
+    ]
+  },
+
+  "signal": {
+    "post_id": "p1",
+    "why_now": "In May Branden said '2026 will be the year for results' and listed five priorities, from AI billing models to faster onboarding. It is now late November, so 2027 planning and the kickoff are being set, with a leadership team that changed in June (new CFO, new Head of Customer Success) and a sales team now selling CPQ, Metering and Payments alongside billing. A hands-on kickoff that gets sales, CS and finance working one multi-product motion is exactly what Deacon James runs."
+  },
+
+  "posts": [
+    {
+      "id": "p1",
+      "url": "https://pulse2.com/maxio-profile-branden-jenkins-interview/",
+      "date": "2026-05-21",
+      "excerpt": "Pulse 2.0 interview. Branden says '2026 will be the year for results', that 'AI-driven agents will enhance human judgement', and that his focus is 'making sure the entire organization is working toward the same outcomes'. Priorities include AI-driven business models, revenue-lifecycle automation, forecasting, integrations, and better onboarding and customer success.",
+      "is_mock": false,
+      "decision": "none",
+      "reason": "This is the signal: the clearest dated statement of his priorities. It is a third-party interview with no comment thread, so it is referenced in the DM instead of commented on."
+    },
+    {
+      "id": "p2",
+      "url": "https://metroatlantaceo.com/news/2026/06/maxio-elevates-jon-cochrane-cfo-and-names-robert-williams-head-customer-success/",
+      "date": "2026-06-11",
+      "excerpt": "Maxio names Jon Cochrane CFO and Robert Williams Head of Customer Success. Branden: the appointments reflect 'the leadership and infrastructure powering Maxio's next phase of growth.'",
+      "is_mock": false,
+      "decision": "skip",
+      "reason": "A celebratory appointment announcement from five months ago. A comment would add nothing and would look like a sales move. Used only as background for the DM and nurture."
+    },
+    {
+      "id": "p3",
+      "url": null,
+      "date": "2026-11-20",
+      "excerpt": "MOCK. Branden posts on LinkedIn looking back on 2026: the product launches, the RevOps.io team joining, and how the company is using AI agents day to day. He says AI should sharpen people's judgement, not replace it, and thanks the team going into 2027 planning.",
+      "is_mock": true,
+      "decision": "comment",
+      "reason": "Mock post (no real LinkedIn post by him could be opened without signing in). Based on verified interview themes. The AI-and-judgement point is one we can add a practical angle to without pitching. Replace with a real post before commenting."
+    }
+  ],
+
+  "facts": [
+    { "id": "f1", "category": "company", "claim": "Maxio lists its headquarters as Atlanta, Georgia, United States.", "source_url": "https://maxio.com/llms.txt", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f2", "category": "company", "claim": "Maxio sales job posts list the location as 'Remote-US (HQ in Atlanta)'.", "source_url": "https://builtin.com/job/sales-director/7495947", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f3", "category": "company", "claim": "Maxio is a billing automation and revenue management platform for B2B SaaS and AI companies, covering CPQ, billing, revenue recognition, payments, collections and metrics.", "source_url": "https://www.maxio.com/about", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f4", "category": "company", "claim": "In 2021 Battery Ventures brought Chargify and SaaSOptics together to form Maxio.", "source_url": "https://www.maxio.com/about", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f5", "category": "company", "claim": "Battery Ventures led a combined growth-equity investment of more than $150 million (date not given).", "source_url": "https://www.maxio.com/about", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f6", "category": "company", "claim": "Maxio has more than 2,000 customers and $17 billion in billings under management (March 2025).", "source_url": "https://www.maxio.com/?p=12017", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f7", "category": "company", "claim": "Maxio has roughly 230-260 employees.", "source_url": "https://builtin.com/company/maxio", "retrieved": "2026-11-27", "status": "assumed", "reasoning": "Built In lists 232 employees (self-reported directory data); earlier press releases cited about 250-260. No current figure from Maxio itself.", "provider": "public-web" },
+    { "id": "f8", "category": "icp", "claim": "Maxio's annual revenue is likely between $20M and $100M.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "Revenue is not published. About 230-260 employees, 2,000+ mostly mid-market SaaS customers and a $150M+ growth-equity investment are consistent with this band for a SaaS company.", "provider": "public-web" },
+    { "id": "f9", "category": "person", "claim": "Branden Jenkins was appointed Maxio CEO on March 26, 2025. He was previously COO at Medius and spent nearly a decade at Oracle NetSuite.", "source_url": "https://www.maxio.com/?p=12017", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f10", "category": "signal", "claim": "In a May 21, 2026 interview Branden said '2026 will be the year for results' and listed priorities including AI-driven business models, revenue-lifecycle automation, forecasting, integrations, and improving onboarding and customer success.", "source_url": "https://pulse2.com/maxio-profile-branden-jenkins-interview/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f11", "category": "person", "claim": "Branden describes his leadership focus as 'building high-performing teams, creating clarity' and 'making sure the entire organization is working toward the same outcomes.'", "source_url": "https://pulse2.com/maxio-profile-branden-jenkins-interview/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f12", "category": "growth", "claim": "Branden cited recent milestones: acquiring RevOps.io and launching Maxio CPQ, Maxio Metering and Maxio Payments Global.", "source_url": "https://pulse2.com/maxio-profile-branden-jenkins-interview/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f13", "category": "growth", "claim": "In June 2026 Maxio promoted Jon Cochrane to CFO and named Robert Williams, who spent over a decade at Oracle NetSuite, Head of Customer Success.", "source_url": "https://metroatlantaceo.com/news/2026/06/maxio-elevates-jon-cochrane-cfo-and-names-robert-williams-head-customer-success/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f14", "category": "event_ownership", "claim": "Maxio's leadership page names Monica Lee as Head of Sales; no CRO or COO is listed.", "source_url": "https://www.maxio.com/about", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f15", "category": "growth", "claim": "Maxio hired a Sales Director reporting to the Head of Sales to lead up to 7 AEs (2 enterprise, 5 mid-market); the posting closed December 1, 2025.", "source_url": "https://builtin.com/job/sales-director/7495947", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f16", "category": "growth", "claim": "Maxio hired a quota-carrying Payments Sales Representative as an overlay to the core sales team; the posting closed March 18, 2026.", "source_url": "https://builtin.com/job/payments-sales-representative-sales-overlay/7495953", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f17", "category": "event_ownership", "claim": "Branden owns or signs off on Maxio's annual kickoff and leadership offsite; the Head of Sales likely runs the sales kickoff content.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "No public evidence about Maxio's kickoff. At a ~250-person company with no CRO or COO, the CEO normally sets the agenda for company-wide planning events.", "provider": "public-web" },
+    { "id": "f18", "category": "person", "claim": "Branden said 'Meeting with customers directly — whether on calls or in person — is essential to us.'", "source_url": "https://pulse2.com/maxio-profile-branden-jenkins-interview/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f19", "category": "signal", "claim": "Branden said 'AI-driven agents will enhance human judgement.'", "source_url": "https://pulse2.com/maxio-profile-branden-jenkins-interview/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f20", "category": "contact", "claim": "No work email for Branden Jenkins is published on a public page.", "source_url": null, "retrieved": "2026-11-27", "status": "unknown", "provider": "public-web" }
+  ],
+
+  "contact": {
+    "work_email": null,
+    "email_status": "not_found",
+    "email_source": null
+  },
+
+  "drafts": {
+    "comment": {
+      "post_id": "p3",
+      "text": "The line about AI sharpening judgement rather than replacing it is the part most teams skip. In finance ops the automation is the easy bit; the hard bit is agreeing who makes the call when the agent's number and the person's number disagree. Did that question come up for your own teams this year?",
+      "uses_facts": ["f19"]
+    },
+    "dm": {
+      "text": "Branden, I read your Pulse 2.0 interview from May where you called 2026 the year for results and set out five priorities, from AI billing models to faster onboarding. With CPQ, Metering and Payments Global now in the lineup and a new CFO and Head of Customer Success since June, the 2027 kickoff probably has more to line up than usual. I work with Deacon James, where we build kickoff sessions around a team's real business problems. How are you thinking about getting sales and CS onto one multi-product playbook for next year?",
+      "uses_facts": ["f10", "f12", "f13"]
+    },
+    "email": {
+      "subject": "One idea for Maxio's 2027 kickoff",
+      "text": "Hi Branden,\n\nIn May you said 2026 would be the year for results, with better onboarding and customer success on the priority list. Maxio now sells CPQ, Metering and Payments Global alongside billing, and has had a new Head of Customer Success since June.\n\nI'm with Deacon James Growth Partners. We run hands-on kickoff and offsite workshops built around a team's real problems, then follow through afterward.\n\nOne idea for your kickoff: take one recent multi-product deal and have sales, CS and finance rebuild it end to end in the room, from quote through onboarding, and agree who owns each handoff.\n\nWould that be useful to talk through for 2027? A yes or no is fine.\n\nThanks,",
+      "uses_facts": ["f10", "f12", "f13"]
+    },
+    "email_vs_dm": "The DM is a short follow-on to the interview and asks an open question. The email has to stand on its own, so it says who Deacon James is in one sentence and offers one concrete kickoff idea with a yes/no question. Both run on one timeline: the email repeats no point from the DM, and any reply or opt-out on either channel stops both.",
+    "nurture": [
+      {
+        "day": 4,
+        "channel": "linkedin",
+        "action": "Share one relevant idea in a short message",
+        "text": "One more thought on your point that meeting customers directly is essential. A few teams we've seen bring one customer into the kickoff for an hour to walk through their first 90 days. Sales and CS hear the same story at the same time, which tends to settle more arguments than any slide.",
+        "uses_facts": ["f18"]
+      },
+      {
+        "day": 8,
+        "channel": "email",
+        "action": "Short email (sends drafts.email)",
+        "uses_facts": ["f10", "f12", "f13"]
+      },
+      {
+        "day": 15,
+        "channel": "linkedin",
+        "action": "Final short note",
+        "text": "Last note from me. Maxio's sales team now has payments overlay reps working alongside the core AEs. If the kickoff needs a session on how those two roles split a deal, I'm happy to share how other teams have run it. Otherwise, good luck with 2027.",
+        "uses_facts": ["f16"]
+      }
+    ],
+    "reply_plays": [
+      {
+        "type": "interested",
+        "next_step": "Offer two 20-minute slots next week and ask who else should join (Head of Sales or People).",
+        "draft": "Glad it's useful. Would Tuesday at 10am or Thursday at 2pm ET work for 20 minutes? If Monica or whoever owns the kickoff agenda should join, happy to include them."
+      },
+      {
+        "type": "not_now",
+        "next_step": "Ask when 2027 planning starts, set a reminder for that date, and stop until then.",
+        "draft": "Understood, thanks for saying so. When does planning for next year's kickoff usually start? I'll check back then and not before."
+      },
+      {
+        "type": "wrong_person",
+        "next_step": "Ask for the name of whoever owns the kickoff (likely the Head of Sales or People lead), then stop.",
+        "draft": "Thanks, that helps. Who on your team owns the kickoff agenda? I'll reach out to them directly and leave you out of it."
+      },
+      {
+        "type": "question",
+        "next_step": "Answer the question in two or three sentences, then offer a 20-minute call only if it fits.",
+        "draft": "Good question. Short answer: we start from one or two real problems your team is working on and build the sessions around those, then check in afterward on what changed. Happy to walk through an example in 20 minutes if that's easier."
+      },
+      {
+        "type": "opt_out",
+        "next_step": "Acknowledge in one line and mark do-not-contact.",
+        "draft": "Understood, I won't reach out again."
+      }
+    ]
+  },
+
+  "open_questions": [
+    "No public LinkedIn post by Branden could be opened without signing in. Searched site:linkedin.com/posts \"Branden Jenkins\" Maxio and general web searches; only a third-party repost mentioning his 'AI in the C-Suite' session came up. p3 is a mock; find a real recent post before using the comment draft.",
+    "No work email is published. An enrichment tool (Clay, Apollo) would be needed to verify one; the app will hold the email step until then.",
+    "HQ sources conflict slightly: llms.txt and job posts say Atlanta, Built In lists Peachtree Corners (still metro Atlanta), and the March 2025 CEO release was datelined San Francisco. Branden's own home base is unknown; he may not be Atlanta-based.",
+    "The Pulse 2.0 interview (May 2026) has him say 'especially in my first 100 days', although he had been CEO about 14 months. The interview may reuse older answers; check before quoting it back to him.",
+    "Revenue and current headcount are not public (f7, f8 are assumptions).",
+    "Monica Lee (Head of Sales) may own the sales kickoff day to day. Her LinkedIn slug suggests a different surname; confirm before using her as a referral or second contact.",
+    "The CFO/CS announcement is dated June 11, 2026 on Metro Atlanta CEO; the Business Wire URL suggests June 10. The drafts say 'since June' to avoid the discrepancy.",
+    "The Payments overlay and Sales Director job posts are closed; the nurture day-15 note assumes the overlay role was filled. Soften it if that can't be confirmed."
+  ]
+}

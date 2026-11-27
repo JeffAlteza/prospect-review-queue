@@ -1,0 +1,180 @@
+{
+  "slug": "kyle-pexton-blue-ridge",
+  "created_at": "2026-11-27T21:25:49+08:00",
+  "input": "Atlanta B2b Software Company",
+  "model": "claude-sonnet-5-5 (Claude Code)",
+
+  "person": {
+    "name": "Kyle J. Pexton",
+    "title": "Chief Executive Officer, Blue Ridge",
+    "location": null,
+    "linkedin_url": null,
+    "persona_fit": "As CEO of a ~250-person PE-backed software company with no CRO, he sets the annual priorities the kickoff is built around. In October 2026 he launched a rebuilt AI-native platform, so the 2027 kickoff is where sales, customer success and partners get aligned on it."
+  },
+
+  "company": {
+    "name": "Blue Ridge (Blue Ridge Global)",
+    "website": "https://blueridgeglobal.com",
+    "hq": "Atlanta, GA",
+    "industry": "B2B software (supply chain planning and inventory optimization)",
+    "summary": "SaaS supply chain planning platform for distributors, manufacturers and retailers: demand forecasting, replenishment, inventory optimization and supply planning. Founded in Atlanta in 2007 by four former supply chain planning practitioners.",
+    "size_estimate": "About 256 employees (Built In); other directories conflict (see f5, open_questions)",
+    "revenue_estimate": "Not public. Likely $20M-$100M (assumed, see f6)",
+    "ownership": "Investor-backed: Great Hill Partners, a growth-oriented private equity firm."
+  },
+
+  "icp": {
+    "verdict": "fit",
+    "score": 90,
+    "criteria": [
+      { "criterion": "Atlanta, Georgia", "result": "pass", "evidence": "Founded in Atlanta; Built In lists HQ as Atlanta, Georgia. Press releases are datelined Atlanta.", "status": "verified", "fact_ids": ["f1", "f5"] },
+      { "criterion": "Revenue $20M-$100M", "result": "unclear", "evidence": "Revenue not public. Built In lists 256 employees and the site claims 220+ customers, which points to the range, but other directories give conflicting headcounts.", "status": "assumed", "fact_ids": ["f4", "f5", "f6"] },
+      { "criterion": "Founder-led or investor-backed", "result": "pass", "evidence": "Backed by Great Hill Partners, a growth private equity firm.", "status": "verified", "fact_ids": ["f3"] },
+      { "criterion": "Industry", "result": "pass", "evidence": "B2B SaaS: supply chain planning software for distributors, manufacturers and retailers.", "status": "verified", "fact_ids": ["f2"] },
+      { "criterion": "Has a kickoff/offsite owner", "result": "pass", "evidence": "CEO Kyle J. Pexton and SVP Sales & Channels Todd Rankin are named on the leadership page.", "status": "verified", "fact_ids": ["f7", "f15"] }
+    ]
+  },
+
+  "signal": {
+    "post_id": "p1",
+    "why_now": "On October 21, 2026 Blue Ridge launched a rebuilt AI-native planning platform, and Kyle framed it as moving the company from supply chain planning to 'Supply Chain Intelligence'. A new platform, a new APAC implementation partner and an open Account Executive role mean sales, customer success and partners need one shared story going into 2027, and that kickoff is likely being planned now. Blue Ridge's own 2026 report is titled 'The Execution Gap', which is the problem Deacon James works on inside teams: turning a kickoff into follow-through."
+  },
+
+  "posts": [
+    {
+      "id": "p1",
+      "url": "https://www.blueridgeglobal.com/news/blue-ridge-launches-next-generation-platform",
+      "date": "2026-10-21",
+      "excerpt": "\"The next era of supply chain planning will be defined by more than just better forecasts. It will run on intelligence ... That is the platform we built, and it is how Blue Ridge is moving the industry from supply chain planning to Supply Chain Intelligence,\" said Kyle Pexton, CEO of Blue Ridge.",
+      "is_mock": false,
+      "decision": "none",
+      "reason": "Real, dated public statement from Kyle in the platform launch press release. It is the outreach trigger, but a press release is not something to comment on."
+    },
+    {
+      "id": "p2",
+      "url": null,
+      "date": "2026-11-18",
+      "excerpt": "A month since we launched our AI-native planning platform. Our 2026 State of the Supply Chain report surveyed 230 supply chain leaders: 76% said forecast accuracy improved, but only 23% refresh forecasts continuously. Better tools aren't the hard part. Changing how teams work every week is.",
+      "is_mock": true,
+      "decision": "comment",
+      "reason": "On-topic and a real point about execution, so a comment can add something without pitching. MOCK: written from verified facts f9 and f13 because no public post by Kyle could be opened without signing in."
+    },
+    {
+      "id": "p3",
+      "url": "https://www.blueridgeglobal.com/news/recteq-selects-blue-ridge-scale-supply-chain-planning",
+      "date": "2026-03-31",
+      "excerpt": "recteq has selected Blue Ridge to modernize its demand forecasting and inventory planning, replacing manual, spreadsheet-based planning. Kyle Pexton: \"recteq is an exceptional brand with a clear vision for using data to drive smarter supply chain decisions...\"",
+      "is_mock": false,
+      "decision": "skip",
+      "reason": "A customer-win announcement from eight months ago. There is nothing to add, and engaging with a sales announcement would look like a sales move."
+    }
+  ],
+
+  "facts": [
+    { "id": "f1", "category": "company", "claim": "Blue Ridge was founded in Atlanta, GA in 2007 by four former supply chain planning practitioners.", "source_url": "https://blueridgeglobal.com/about/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f2", "category": "company", "claim": "Blue Ridge sells SaaS supply chain planning and inventory optimization software to distributors, manufacturers and retailers.", "source_url": "https://blueridgeglobal.com/about/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f3", "category": "company", "claim": "Blue Ridge is backed by Great Hill Partners, a growth-oriented private equity firm.", "source_url": "https://blueridgeglobal.com/about/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f4", "category": "company", "claim": "Blue Ridge reports 220+ customers across North America and Europe.", "source_url": "https://blueridgeglobal.com/about/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f5", "category": "company", "claim": "Built In lists Blue Ridge with 256 employees and HQ in Atlanta, Georgia.", "source_url": "https://builtin.com/company/blue-ridge", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f6", "category": "icp", "claim": "Annual revenue is likely between $20M and $100M.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "Revenue is not published. About 256 employees at a typical $100K-$200K of SaaS revenue per employee gives roughly $25M-$50M, and 220+ mid-market and enterprise customers fit that range. Other directories list 51-200 or ~600 people, so this is a rough estimate.", "provider": "public-web" },
+    { "id": "f7", "category": "person", "claim": "Kyle J. Pexton is Chief Executive Officer of Blue Ridge.", "source_url": "https://blueridgeglobal.com/our-team", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f8", "category": "person", "claim": "Kyle Pexton has 25+ years in SaaS and B2B software and was previously CFO, then President, of NMI. He is a licensed CPA.", "source_url": "https://blueridgeglobal.com/our-team", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f9", "category": "signal", "claim": "On 2026-10-21 Blue Ridge launched an AI-native planning platform built on Databricks, with an Adaptive ML Forecast Engine and connections to 40+ ERP systems.", "source_url": "https://www.blueridgeglobal.com/news/blue-ridge-launches-next-generation-platform", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f10", "category": "signal", "claim": "In the launch release Kyle Pexton said Blue Ridge is moving the industry 'from supply chain planning to Supply Chain Intelligence'.", "source_url": "https://techintelpro.com/news/ai/agentic-ai/blue-ridge-launches-ai-native-supply-chain-planning-platform", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f11", "category": "growth", "claim": "On 2026-01-28 Blue Ridge named Extolla its implementation partner across Asia-Pacific (Australia, New Zealand, Singapore, Hong Kong, Thailand).", "source_url": "https://www.blueridgeglobal.com/news/blue-ridge-partners-extolla-asia-pacific", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f12", "category": "growth", "claim": "On 2026-09-08 Blue Ridge expanded Blu, its generative AI, to guide planners from a question to an approved order.", "source_url": "https://www.blueridgeglobal.com/news/blu-generative-ai-from-question-to-approved-order", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f13", "category": "signal", "claim": "Blue Ridge's 2026 State of the Supply Chain report, 'The Execution Gap is Widening', surveyed 230 supply chain leaders: 76% report improved forecast accuracy, but only 23% continuously refresh forecasts.", "source_url": "https://www.blueridgeglobal.com/guides/state-of-supply-chain-2026-report", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f14", "category": "event_ownership", "claim": "Kyle Pexton likely sets the agenda and priorities for Blue Ridge's annual kickoff.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "No public evidence of him speaking about a kickoff. At a ~250-person PE-backed company with no CRO, the CEO usually owns the annual plan the kickoff is built around, and the October platform launch makes 2027 a launch year.", "provider": "public-web" },
+    { "id": "f15", "category": "event_ownership", "claim": "Todd Rankin is SVP Sales & Channels at Blue Ridge, based in Salt Lake City.", "source_url": "https://blueridgeglobal.com/our-team", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f16", "category": "company", "claim": "The leadership page lists no CRO, COO or VP Sales; sales is led by an SVP Sales & Channels.", "source_url": "https://blueridgeglobal.com/our-team", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f17", "category": "growth", "claim": "Built In lists an open Account Executive role (remote, United States) at Blue Ridge.", "source_url": "https://builtin.com/company/blue-ridge", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f18", "category": "growth", "claim": "On 2026-03-31 recteq selected Blue Ridge to replace spreadsheet-based demand forecasting and inventory planning.", "source_url": "https://www.blueridgeglobal.com/news/recteq-selects-blue-ridge-scale-supply-chain-planning", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f19", "category": "company", "claim": "Blue Ridge has a General Manager, Europe (Judith Zielinski) on its leadership team.", "source_url": "https://blueridgeglobal.com/our-team", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f20", "category": "contact", "claim": "No work email for Kyle Pexton is published on any page reviewed. The only published address is the generic press contact.", "source_url": null, "retrieved": "2026-11-27", "status": "unknown", "provider": "public-web" }
+  ],
+
+  "contact": {
+    "work_email": null,
+    "email_status": "not_found",
+    "email_source": null
+  },
+
+  "drafts": {
+    "comment": {
+      "post_id": "p2",
+      "text": "The gap between 76% seeing better accuracy and 23% refreshing continuously is the interesting part. It suggests the forecast isn't the bottleneck; the weekly habit of acting on it is. Do the customers who refresh continuously tend to share anything, like a named owner or a fixed review cadence?",
+      "uses_facts": ["f13"]
+    },
+    "dm": {
+      "text": "Thanks for connecting, Kyle. Your 2026 report put a number on something a lot of planning leaders feel: 76% saw forecast accuracy improve, but only 23% refresh forecasts continuously. With the new platform out since October, I'd guess the 2027 kickoff has a similar challenge inside Blue Ridge: getting sales, customer success and partners like Extolla telling the same story and acting on it in Q1. Is the kickoff something you shape directly, or does your sales leadership run it?",
+      "uses_facts": ["f13", "f9", "f11", "f14"]
+    },
+    "email": {
+      "subject": "Your 2027 kickoff and the execution gap",
+      "text": "Hi Kyle,\n\nBlue Ridge's 2026 report calls it the execution gap: teams invest in better tools, but performance doesn't follow. Only 23% refresh forecasts continuously.\n\nI'm with Deacon James Growth Partners in Atlanta. We run hands-on working sessions at leadership and sales kickoffs, built around a real business problem, and then help teams follow through.\n\nWith the AI-native platform launched in October, one idea: a kickoff session where sales and customer success work through one real customer rollout end to end, and leave with owners and a 30-day check-in.\n\nWould a one-page outline of how that session runs be useful?\n\n[Your name]\nDeacon James Growth Partners",
+      "uses_facts": ["f13", "f9", "f1"]
+    },
+    "email_vs_dm": "The DM is a short follow-on to the connection and only asks who owns the kickoff. The email assumes no prior conversation, so it says who Deacon James is in one sentence and offers one concrete session idea tied to the October launch, ending in a yes/no question. Both run on one timeline: the email only goes if the DM gets no reply, it doesn't repeat the DM's ownership question, and any reply or opt-out on either channel stops both.",
+    "nurture": [
+      {
+        "day": 4,
+        "channel": "linkedin",
+        "action": "Share one relevant idea (or comment on a new post from Kyle if he has posted)",
+        "text": "Kyle, one thought on the APAC side: with Extolla now implementing in Australia, Singapore and the rest of the region, a kickoff is also a chance to get partner consultants and your own customer success team working from the same rollout playbook. Happy to share what that session looks like if it's ever useful.",
+        "uses_facts": ["f11"]
+      },
+      {
+        "day": 8,
+        "channel": "email",
+        "action": "Short email (sends drafts.email; held unless a verified work email is found)",
+        "uses_facts": ["f13", "f9"]
+      },
+      {
+        "day": 15,
+        "channel": "linkedin",
+        "action": "Final short note",
+        "text": "Last note from me, Kyle. If the 2027 kickoff is already set, no problem. If you're still shaping it and want a second pair of eyes on one working session, I'm glad to help. Either way, congrats on the Databricks-based platform launch.",
+        "uses_facts": ["f9"]
+      }
+    ],
+    "reply_plays": [
+      {
+        "type": "interested",
+        "next_step": "Offer two 20-minute slots next week and ask who else should join (likely the SVP Sales & Channels).",
+        "draft": "Great. Would Tuesday at 10am or Thursday at 2pm ET work for 20 minutes? If Todd or whoever runs the kickoff logistics should join, bring them along."
+      },
+      {
+        "type": "not_now",
+        "next_step": "Ask when kickoff planning starts, set a reminder for that month, and stop until then.",
+        "draft": "Understood, thanks for saying so. When does planning for the next kickoff usually start? I'll check back then and not before."
+      },
+      {
+        "type": "wrong_person",
+        "next_step": "Ask for the name of whoever runs the sales kickoff (likely Todd Rankin), thank him, then stop contacting Kyle.",
+        "draft": "Thanks, Kyle. Who's the right person to talk to about the kickoff? Happy to reach out to them directly and mention you pointed me their way."
+      },
+      {
+        "type": "question",
+        "next_step": "Answer the question in two or three sentences, then offer a short call only if it helps.",
+        "draft": "Good question. [Direct two-sentence answer.] If it's easier to walk through on a short call, I'm glad to, but no pressure."
+      },
+      {
+        "type": "opt_out",
+        "next_step": "Acknowledge in one line, stop all follow-ups, and mark him do-not-contact.",
+        "draft": "Understood, Kyle. I won't reach out again."
+      }
+    ]
+  },
+
+  "open_questions": [
+    "No public LinkedIn post by Kyle Pexton could be found or opened without signing in (searched: site:linkedin.com/posts \"Kyle Pexton\", \"Kyle Pexton\" Blue Ridge, Blue Ridge newsroom). Post p2 is a MOCK built from facts f9 and f13. Before commenting, find a real recent post and rewrite the comment for it.",
+    "Revenue is not public, and headcount sources conflict: Built In says 256, another directory says 51-200, another about 607. Confirm with Clay/Apollo before relying on the $20M-$100M estimate (f6).",
+    "Kickoff ownership is assumed (f14). There is no CRO; Todd Rankin, SVP Sales & Channels (Salt Lake City), may run the sales kickoff day to day. Consider him as a second contact.",
+    "No work email for Kyle is published (only press@blueridgeglobal.com, which is a generic press address and should not be used). Verify a work email with an enrichment tool (Clay, Apollo) before the email step; the app will hold it until then.",
+    "Kyle's location and his CEO start date were not found on public pages. Search results cite a 2023 Business Wire release naming him CEO, but it could not be opened (Business Wire returned 403).",
+    "The 2026 report stats (f13) come from the report's public landing page; the full report is gated. Confirm the numbers before quoting them in the DM or email.",
+    "Press release dates differ by a day between page header and dateline (e.g. recteq: 30 vs 31 March). Datelines are used.",
+    "Do not confuse with Blue Ridge Associates (equity compensation administration), a different company that also appears in 2026 news.",
+    "No public opt-out or 'no outreach' statement from Kyle was found."
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "slug": "larry-richardson-ameripro-health",
+  "created_at": "2026-11-27T21:02:39+08:00",
+  "input": "Atlanta Healthcare Services",
+  "model": "claude-sonnet-5-5 (Claude Code)",
+
+  "person": {
+    "name": "Larry Richardson",
+    "title": "Chairman and Chief Executive Officer, AmeriPro Health",
+    "location": null,
+    "linkedin_url": null,
+    "persona_fit": "Co-founder, CEO since March 2025 and Chairman since September 2025. In the past 18 months he has added a new CFO, a Chief of Staff (now Chief of Operations) and new state operations directors. Getting that executive team and the operations directors in 10 states onto one 2027 plan is his call."
+  },
+
+  "company": {
+    "name": "AmeriPro Health",
+    "website": "https://www.ameriprohealth.com",
+    "hq": "Atlanta, GA (Dunwoody area)",
+    "industry": "Healthcare services (911 and non-emergency EMS, medical transportation and patient logistics)",
+    "summary": "A tech-enabled medical transportation and patient logistics company, founded in 2018 in metro Atlanta. It runs 911 and non-emergency ambulance service for counties, cities and health systems, and wins most new markets through county contracts and competitive bids.",
+    "size_estimate": "More than 1,500 employees across 10 states (company release, March 2026). The homepage lists 74 counties and 2M+ residents served.",
+    "revenue_estimate": "Not public. As a 2026 Georgia Fast 40 honoree, its 2025 revenue was between $15M and $1B. From headcount, an estimated $80M-$150M (f7), which could be above the $100M ICP ceiling. Unconfirmed.",
+    "ownership": "Investor-backed and founder-led: growth partnership with Whistler Capital Partners (Nashville healthcare PE) since February 2024. Co-founder Larry Richardson is CEO and Chairman."
+  },
+
+  "icp": {
+    "verdict": "fit",
+    "score": 90,
+    "criteria": [
+      { "criterion": "Atlanta, Georgia", "result": "pass", "evidence": "Whistler's partner AIM13 lists the HQ as Atlanta, GA. The company was founded in metro Atlanta in 2018, and its 2026 releases carry an Atlanta dateline.", "status": "verified", "fact_ids": ["f1", "f2"] },
+      { "criterion": "Revenue $20M-$100M", "result": "unclear", "evidence": "Revenue is not public. The Fast 40 listing confirms 2025 revenue between $15M and $1B. The 1,500+ headcount points to roughly $80M-$150M, so the company may be above the range.", "status": "assumed", "fact_ids": ["f6", "f4", "f7"] },
+      { "criterion": "Founder-led or investor-backed", "result": "pass", "evidence": "Both apply: Whistler Capital Partners growth partnership since 2024, and co-founder Larry Richardson is CEO and Chairman.", "status": "verified", "fact_ids": ["f5", "f8"] },
+      { "criterion": "Industry", "result": "pass", "evidence": "Healthcare services: 911 and non-emergency EMS and medical transportation.", "status": "verified", "fact_ids": ["f3"] },
+      { "criterion": "Has a kickoff/offsite owner", "result": "pass", "evidence": "Co-founder, Chairman and CEO Larry Richardson is named on the team page and quoted in every 2026 release.", "status": "verified", "fact_ids": ["f8", "f15"] }
+    ]
+  },
+
+  "signal": {
+    "post_id": "p2",
+    "why_now": "On November 17, 2026 AmeriPro announced it ranked No. 60 on Best Practice Institute's America's Top 100 Most Loved Workplaces, a list based on employee feedback. It comes at the end of a year with four new 911/EMS contracts (Detroit, Lincoln Park, Magoffin County KY, Clinch County GA) and a new CFO. Richardson is now planning 2027 with a fairly new executive team and operations directors across 10 states. That is the moment a leadership offsite built around one real problem, such as launching new contracts the same way everywhere while keeping the culture that won the award, is most useful."
+  },
+
+  "posts": [
+    {
+      "id": "p1",
+      "url": null,
+      "date": "2026-11-18",
+      "excerpt": "Proud of this team. AmeriPro was named No. 60 on America's Top 100 Most Loved Workplaces for 2026. This one belongs to our medics and EMTs, who earn it on every shift across 10 states, including the new crews who joined us in Detroit, Lincoln Park, Magoffin County and Clinch County this year.",
+      "is_mock": true,
+      "decision": "comment",
+      "reason": "Recent and on-topic, and it raises a real operating question (keeping culture consistent while launching new markets) that a comment can add to without pitching. MOCK: written from verified facts f10, f11, f13 and f12 because no public LinkedIn post by Larry Richardson or AmeriPro could be found or opened without signing in."
+    },
+    {
+      "id": "p2",
+      "url": "https://www.ameriprohealth.com/press-releases/ameripro-health-named-one-of-americas-top-100-most-loved-workplaces-r-for-2026",
+      "date": "2026-11-17",
+      "excerpt": "AmeriPro Health ranked No. 60 on Best Practice Institute's America's Top 100 Most Loved Workplaces for 2026. Larry Richardson, CEO: \"Being named one of America's Top 100 Most Loved Workplaces is meaningful.\"",
+      "is_mock": false,
+      "decision": "skip",
+      "reason": "A company press release on their own site, not a post that takes comments, and an award announcement with nothing to add beyond congratulations. Used as the dated signal and as the source for f10 and f20."
+    },
+    {
+      "id": "p3",
+      "url": "https://www.ameriprohealth.com/press-releases/ameripro-health-wins-competitive-bid-to-expand-911-ems-support-in-detroit",
+      "date": "2026-03-25",
+      "excerpt": "AmeriPro won a competitive bid to give the City of Detroit and Detroit Fire Department supplemental 911 coverage with eight ambulances. Richardson: \"Being selected through a competitive process to expand our role in Detroit speaks to our team's strength.\"",
+      "is_mock": false,
+      "decision": "none",
+      "reason": "Real and public but eight months old, and a press release, not a post. Used as verified context (f4, f11)."
+    },
+    {
+      "id": "p4",
+      "url": "https://www.ameriprohealth.com/press-releases/ameripro-health-awarded-clinch-county-georgia-ems-contract",
+      "date": "2026-07-24",
+      "excerpt": "Clinch County, Georgia commissioners unanimously approved AmeriPro as the county's EMS provider, with one dedicated 24-hour ALS ambulance. Richardson: \"Rural communities face unique challenges when it comes to sustaining high-quality emergency medical services.\"",
+      "is_mock": false,
+      "decision": "none",
+      "reason": "Real, public and four months old. A press release, not a post. Used as verified context (f12) and in the email."
+    }
+  ],
+
+  "facts": [
+    { "id": "f1", "category": "company", "claim": "AmeriPro Health is headquartered in Atlanta, GA.", "source_url": "https://www.aim13.com/ameripro-health", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f2", "category": "company", "claim": "Founded in 2018 in metro Atlanta by Larry Richardson and Suhas Uppalapati.", "source_url": "https://metroatlantaceo.com/news/2025/03/ameripro-health-names-larry-richardson-ceo", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f3", "category": "company", "claim": "Describes itself as a tech-enabled medical transportation and patient logistics company providing 911 and ambulance services to health systems and communities.", "source_url": "https://metroatlantaceo.com/news/2025/09/ameripro-health-board-directors-elects-ceo-and-co-founder-larry-richardson-chairman", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f4", "category": "growth", "claim": "More than 1,500 employees across ten states (March 2026), up from about 1,300 in nine states in 2025.", "source_url": "https://www.ameriprohealth.com/press-releases/ameripro-health-wins-competitive-bid-to-expand-911-ems-support-in-detroit", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f5", "category": "company", "claim": "Announced a growth partnership with Whistler Capital Partners, a Nashville healthcare-focused private equity firm, in February 2024.", "source_url": "https://www.ameriprohealth.com/press-releases/ameripro-health-announces-growth-partnership-with-whistler-capital-partners", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f6", "category": "icp", "claim": "AmeriPro Health LLC is a 2026 Georgia Fast 40 honoree (ACG Atlanta, announced May 5, 2026). Honorees reported 2025 revenue between $15 million and $1 billion.", "source_url": "https://www.acg.org/sites/default/files/2026-06/ACG%202026%20Georgia%20Fast%2040%20Honorees%20Post%20Event%20Press%20Release.pdf", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f7", "category": "icp", "claim": "Estimated annual revenue of roughly $80M-$150M.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "Private ambulance and EMS operators typically bring in about $55K-$100K of revenue per employee. At 1,500+ employees that gives about $80M-$150M. The Fast 40 band ($15M-$1B) is too wide to narrow it further. It may be above the $100M ICP ceiling.", "provider": "public-web" },
+    { "id": "f8", "category": "person", "claim": "Larry Richardson is co-founder and Chairman and CEO. He became CEO on March 4, 2025 (previously Chief Business Officer) and was elected Chairman in September 2025.", "source_url": "https://www.ameriprohealth.com/the-team/larry-richardson", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f9", "category": "person", "claim": "Richardson served eight years as an active-duty Marine, is a licensed critical care paramedic, and holds an MBA from UGA's Terry College of Business.", "source_url": "https://metroatlantaceo.com/news/2025/03/ameripro-health-names-larry-richardson-ceo", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f10", "category": "signal", "claim": "On November 17, 2026 AmeriPro was named No. 60 on Best Practice Institute's America's Top 100 Most Loved Workplaces for 2026, which is based on employee feedback.", "source_url": "https://www.ameriprohealth.com/press-releases/ameripro-health-named-one-of-americas-top-100-most-loved-workplaces-r-for-2026", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f11", "category": "growth", "claim": "In March 2026 AmeriPro won a competitive bid for supplemental 911 coverage for the City of Detroit and Detroit Fire Department, with eight ambulances.", "source_url": "https://www.ameriprohealth.com/press-releases/ameripro-health-wins-competitive-bid-to-expand-911-ems-support-in-detroit", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f12", "category": "growth", "claim": "In July 2026 Clinch County, Georgia commissioners unanimously approved AmeriPro as EMS provider: one 24-hour ALS ambulance, a one-year term with a renewal option, starting August 7.", "source_url": "https://www.ameriprohealth.com/press-releases/ameripro-health-awarded-clinch-county-georgia-ems-contract", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f13", "category": "growth", "claim": "Other 2026 contracts: Lincoln Park, MI 911 contract (April 21) and Magoffin County, KY EMS contract (July 1).", "source_url": "https://www.ameriprohealth.com/press-releases", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f14", "category": "growth", "claim": "Leadership additions: Anup Gopalakrishnan became CFO in June 2026 to oversee budgeting, forecasting and long-term growth. Jeff Ertwine joined in October 2025 as Chief of Staff overseeing the Project Management Office and is now listed as Chief of Operations. Sannid Saleh became Director of Operations for Michigan in May 2026.", "source_url": "https://metroatlantaceo.com/news/2026/06/ameripro-health-appoints-anup-gopalakrishnan-chief-financial-officer/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f15", "category": "event_ownership", "claim": "Richardson likely owns, or at least approves, any annual leadership offsite or 2027 planning session.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "As co-founder, CEO and Chairman of a mid-size PE-backed company, he sits above the whole executive team and has rebuilt it over the past 18 months (f14). No public source mentions an AmeriPro offsite, kickoff or leadership meeting.", "provider": "public-web" },
+    { "id": "f16", "category": "company", "claim": "The team page lists no VP Sales or CRO. Growth roles are Thomas McEntee (Chief Business Officer) and a Partner Integration team (one Senior Director and two Directors).", "source_url": "https://www.ameriprohealth.com/the-team", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f17", "category": "company", "claim": "The homepage lists 10 states served, 74 counties served and 2 million+ residents served, with state-level directors of operations for regions including Michigan, Kentucky & Indiana, and Georgia & Tennessee.", "source_url": "https://www.ameriprohealth.com/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f18", "category": "contact", "claim": "No work email for Larry Richardson is published on the company site, team profile or press releases.", "source_url": null, "retrieved": "2026-11-27", "status": "unknown", "provider": "public-web" },
+    { "id": "f19", "category": "company", "claim": "The Clinch County release says AmeriPro provides 911 EMS to 12 counties across South Georgia.", "source_url": "https://www.ameriprohealth.com/press-releases/ameripro-health-awarded-clinch-county-georgia-ems-contract", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f20", "category": "company", "claim": "The Most Loved Workplaces release credits tuition reimbursement, ongoing training and mentorship, and professional development.", "source_url": "https://www.ameriprohealth.com/press-releases/ameripro-health-named-one-of-americas-top-100-most-loved-workplaces-r-for-2026", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f21", "category": "person", "claim": "Richardson in September 2025: \"With AI and advanced data analytics, AmeriPro is bringing scalable patient navigation and care solutions to both urban and rural communities.\"", "source_url": "https://metroatlantaceo.com/news/2025/09/ameripro-health-board-directors-elects-ceo-and-co-founder-larry-richardson-chairman", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" }
+  ],
+
+  "contact": {
+    "work_email": null,
+    "email_status": "not_found",
+    "email_source": null
+  },
+
+  "drafts": {
+    "comment": {
+      "post_id": "p1",
+      "text": "In EMS, most of the people who decide whether a workplace feels good are on a 24-hour shift in a county a long way from headquarters. A ranking built on employee feedback says a lot about the local directors and field supervisors. Curious what has mattered most in keeping that consistent when a new contract goes live in a few weeks, like Clinch County did this summer.",
+      "uses_facts": ["f10", "f12", "f17"]
+    },
+    "dm": {
+      "text": "Thanks for connecting, Larry. No. 60 on the Most Loved Workplaces list stands out in a year when AmeriPro also took on Detroit, Lincoln Park, Magoffin County and Clinch County. That's a lot of new crews for the operations directors and partner integration team to bring in while keeping the culture that earned the ranking. When your leadership team plans 2027, is a repeatable way to launch new contracts on the agenda?",
+      "uses_facts": ["f10", "f11", "f13", "f12", "f16"]
+    },
+    "email": {
+      "subject": "2027 planning for AmeriPro's new markets",
+      "text": "Larry,\n\nThis year AmeriPro added Detroit, Lincoln Park, Magoffin County and Clinch County to its 911 work, and was just named No. 60 on the Most Loved Workplaces list.\n\nI'm with Deacon James Growth Partners in Atlanta. We run hands-on workshops at leadership offsites and kickoffs, built around one real business problem, and then help the team follow through.\n\nOne idea for 2027: have your operations directors and partner integration leads take one recent launch, such as Clinch County, and turn what worked into a shared playbook for the next contract.\n\nWould a one-page outline of how that session runs be useful?\n\n[Name]",
+      "uses_facts": ["f11", "f13", "f12", "f10", "f16", "f17"]
+    },
+    "email_vs_dm": "The email has to stand on its own, so it says who Deacon James is in one line and offers one concrete session idea (a contract-launch playbook built from Clinch County). The DM only asks whether launch consistency is on the 2027 agenda. Both channels share one timeline: the email does not repeat the DM's question, and any reply or opt-out on either channel stops both.",
+    "nurture": [
+      {
+        "day": 4,
+        "channel": "linkedin",
+        "action": "Engage with a new post if one appears; otherwise send a short note",
+        "text": "Saw Anup Gopalakrishnan joined as CFO in June to run budgeting and forecasting. The first full planning cycle with a new CFO is often when operations and finance agree on what a good first year looks like for a new contract.",
+        "uses_facts": ["f14"]
+      },
+      {
+        "day": 8,
+        "channel": "email",
+        "action": "Short email (sends drafts.email; held until a work email is verified)",
+        "uses_facts": ["f11", "f13", "f12", "f10", "f16", "f17"]
+      },
+      {
+        "day": 15,
+        "channel": "linkedin",
+        "action": "Final short note",
+        "text": "Last note from me. With 74 counties across 10 states, getting the state operations directors in one room is a rare chance to compare notes. If a working session for that group would help before 2027, I'm glad to share how other multi-site teams have run one. Either way, good luck with the new contracts.",
+        "uses_facts": ["f17"]
+      }
+    ],
+    "reply_plays": [
+      {
+        "type": "interested",
+        "next_step": "Offer two 20-minute slots next week and ask who else should join (for example the Chief of Operations or Chief Business Officer).",
+        "draft": "Glad it's useful. Would Tuesday at 10 or Thursday at 2 next week work for 20 minutes? If Jeff or Thomas should be on it too, happy to include them."
+      },
+      {
+        "type": "not_now",
+        "next_step": "Ask when 2027 planning starts, set a reminder for four weeks before that, and stop until then.",
+        "draft": "Understood, thanks for the quick reply. When does your team usually start planning the year? I'll check back then and not before."
+      },
+      {
+        "type": "wrong_person",
+        "next_step": "Ask for an intro to whoever runs leadership meetings (likely Chief of Operations Jeff Ertwine or CHRO Lori Riordan), then stop.",
+        "draft": "Thanks, Larry. Who on your team usually puts together leadership meetings or the annual planning session? I'll reach out to them directly and leave you be."
+      },
+      {
+        "type": "question",
+        "next_step": "Answer the question in two or three sentences, then offer a 20-minute call only if they want more.",
+        "draft": "Good question. In short: we design one working session around a problem your team picks, such as launching new contracts, run it with your leaders, and check in on follow-through for the next 90 days. Happy to walk through an example on a short call if that helps."
+      },
+      {
+        "type": "opt_out",
+        "next_step": "Acknowledge in one line, mark as opted out, and stop all outreach.",
+        "draft": "Understood, I won't reach out again."
+      }
+    ]
+  },
+
+  "open_questions": [
+    "No public post by Larry Richardson or AmeriPro was found. Tried: site:linkedin.com/posts with his name plus AmeriPro, site:linkedin.com/posts with the company plus 2026, and the Most Loved Workplaces announcement plus LinkedIn. p1 is a MOCK. Before commenting, find a real post on his public LinkedIn or the AmeriPro company page (the award was likely posted around November 17-18) and redo the comment.",
+    "Revenue may be above the $100M ICP ceiling. 1,500+ employees in EMS suggests about $80M-$150M (f7). Confirm with Clay or Apollo before investing much time. If it's over $100M, the ICP verdict should drop.",
+    "The Clinch County release (July 2026) says AmeriPro 'employs 335 people', while the March 2026 Detroit release says more than 1,500. The 335 figure most likely means South Georgia operations only, but the release doesn't say.",
+    "LinkedIn profile not found. Confirm the right profile (Larry Richardson, Chairman and CEO, AmeriPro Health) before the blank invite is sent. Location is not confirmed beyond the Atlanta HQ.",
+    "No work email is published (f18). An enrichment tool (Clay, Apollo) would need to verify one; until then the app holds the email step.",
+    "No public evidence of an AmeriPro leadership offsite, kickoff or annual planning meeting, or of who plans it (f15). The Chief of Operations (Jeff Ertwine, who ran the PMO) or CHRO Lori Riordan may own logistics.",
+    "There is no VP Sales or CRO. Growth runs through the Chief Business Officer and the Partner Integration team (f16), which wins contracts through county bids. The drafts treat them as the 'sales' side, so check that this framing fits Deacon James's offer.",
+    "Simplify Jobs mentions a county that replaced AmeriPro over response times. This was not verified and is not used in the drafts, but the reviewer should know about it before outreach.",
+    "The Adam Koontz COO release (accessnewswire) and the Business Wire chairman release returned 403. The current team page lists no COO, so Koontz may have left. Not used.",
+    "No public opt-out or 'no contact' statement from Larry Richardson was found."
+  ]
+}

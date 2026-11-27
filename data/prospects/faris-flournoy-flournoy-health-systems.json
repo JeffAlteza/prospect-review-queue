@@ -1,0 +1,344 @@
+{
+  "slug": "faris-flournoy-flournoy-health-systems",
+  "created_at": "2026-11-27T13:25:38.000Z",
+  "input": "Atlanta healthcare services",
+  "model": "claude-sonnet-5-5 (Claude Code)",
+
+  "person": {
+    "name": "Faris Flournoy",
+    "title": "Chief Executive Officer, Flournoy Health Systems; President, Primecare Home Care Services, Inc.",
+    "location": "Atlanta, GA (company HQ)",
+    "linkedin_url": null,
+    "persona_fit": "As CEO of a family-owned company, he sits at the top of a small VP-level team (Operations, Finance/HR, Legal) with no COO or CRO listed, so he most likely sets the agenda for any leadership offsite or annual planning session. He has said publicly that he leads from the field, not from the office."
+  },
+
+  "company": {
+    "name": "Flournoy Health Systems (Primecare Home Care Services)",
+    "website": "https://www.flournoyhealthsystems.org/",
+    "hq": "1700 Water Place SE, Suite 306, Atlanta, GA 30339",
+    "industry": "Healthcare services: home care, hospice, and pediatric services (Medicaid personal care, Structured Family Caregiving)",
+    "summary": "Flournoy Health Systems is the home care management company behind a portfolio of home-based care organizations in Georgia and Indiana, including Primecare Home Care, Primecare Hospice, and Primecare Pediatrics. It started in 2007 in the founders' mother's living room in Milledgeville, GA.",
+    "size_estimate": "More than 3,300 people, per Saporta Report (Sept 2026). Most are likely field caregivers.",
+    "revenue_estimate": "Not public. Assumed $50M-$100M, but it could be above $100M (see f13).",
+    "ownership": "Family-owned and family-run. No PE or VC backing found."
+  },
+
+  "icp": {
+    "verdict": "fit",
+    "score": 90,
+    "criteria": [
+      {
+        "criterion": "Atlanta, Georgia",
+        "result": "pass",
+        "evidence": "The company website lists HQ at 1700 Water Place SE, Suite 306, Atlanta, GA 30339, and the CTO role was posted for Atlanta.",
+        "status": "verified",
+        "fact_ids": ["f1", "f9"]
+      },
+      {
+        "criterion": "Revenue $20M-$100M",
+        "result": "unclear",
+        "evidence": "No revenue is public. One third-party data site estimates $50M-$100M. More than 3,300 staff and 90% three-year growth suggest the company is in range, but it could be above $100M.",
+        "status": "assumed",
+        "fact_ids": ["f6", "f7", "f13"]
+      },
+      {
+        "criterion": "Founder-led or investor-backed",
+        "result": "pass",
+        "evidence": "The company is described as family-owned. It was started in 2007 by brothers in the Flournoy family, and a Flournoy family member is CEO. Faris's own founder status is not confirmed.",
+        "status": "assumed",
+        "fact_ids": ["f4", "f14"]
+      },
+      {
+        "criterion": "Industry",
+        "result": "pass",
+        "evidence": "Healthcare services: home care, hospice, and pediatric services.",
+        "status": "verified",
+        "fact_ids": ["f2", "f3"]
+      },
+      {
+        "criterion": "Has a kickoff/offsite owner",
+        "result": "pass",
+        "evidence": "Faris Flournoy is CEO, per the company leadership page.",
+        "status": "verified",
+        "fact_ids": ["f5", "f15"]
+      }
+    ]
+  },
+
+  "signal": {
+    "post_id": "p2",
+    "why_now": "In September 2026 the company was profiled for its 2026 Inc. 5000 listing (90% three-year growth, more than 3,300 people), along with a plan to acquire other home care agencies. It has also been adding executive roles, such as a CTO meant to work with the CEO, COO, and a Growth Team. A leadership team growing through acquisitions, with new executives joining, needs a shared plan, and late November is when 2027 planning sessions get booked. That is the problem Deacon James works on."
+  },
+
+  "posts": [
+    {
+      "id": "p1",
+      "url": null,
+      "date": "2026-11-20",
+      "excerpt": "MOCK (not a real post): Faris reflects on Primecare's growth heading into 2027, credits the caregivers and field staff, and says he would rather be out with teams than behind a desk. Built from verified facts f6, f7, and f16; no real wording is quoted.",
+      "is_mock": true,
+      "decision": "comment",
+      "reason": "A post about growth and leading from the field lets us add a real observation about keeping field contact as the company scales, without any sales angle. It is a mock: replace it with a real recent post before commenting, or drop the comment step."
+    },
+    {
+      "id": "p2",
+      "url": "https://saportareport.com/georgias-flournoy-health-systems-company-lands-on-inc-5000-after-90-percent-growth/",
+      "date": "2026-09-07",
+      "excerpt": "Saporta Report: Primecare Home Care Services, under Flournoy Health Systems, named a 2026 Inc. 5000 honoree (No. 3,264) after 90% growth over three years. Employs more than 3,300 people. Plans to expand its footprint and pursue acquisitions of other home care agencies. CEO Faris Flournoy: \"I don't believe in just sitting in the office and pounding the computer.\"",
+      "is_mock": false,
+      "decision": "skip",
+      "reason": "This is a third-party news article, not his own post, so there is no comment thread to join. A reply about an award with nothing to add would look like a sales move. It is used as the reason to reach out in the DM and email instead."
+    },
+    {
+      "id": "p3",
+      "url": "https://zeno.fm/podcast/mcknights-podcast/episodes/ceo-flournoy-is-on-mission-to-expand-hospital-at-home-to-medicaid-beneficiaries/",
+      "date": "2026-03-26",
+      "excerpt": "McKnight's Home Care podcast: \"CEO Flournoy is on mission to expand hospital-at-home to Medicaid beneficiaries.\" Faris Flournoy wants to show hospitals that home care can reliably support hospital-at-home for Medicaid patients.",
+      "is_mock": false,
+      "decision": "none",
+      "reason": "Eight months old and on a podcast platform. It is used as background for the day-4 nurture note, not for a comment."
+    }
+  ],
+
+  "facts": [
+    {
+      "id": "f1",
+      "category": "company",
+      "claim": "Flournoy Health Systems HQ is 1700 Water Place SE, Suite 306, Atlanta, GA 30339.",
+      "source_url": "https://www.flournoyhealthsystems.org/",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    },
+    {
+      "id": "f2",
+      "category": "company",
+      "claim": "Flournoy Health Systems is the home care management company behind a growing portfolio of home-based care organizations across Georgia and Indiana.",
+      "source_url": "https://www.flournoyhealthsystems.org/",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    },
+    {
+      "id": "f3",
+      "category": "company",
+      "claim": "Portfolio listed on the site: Primecare Home Care Georgia, Primecare Home Care Indiana, Primecare Hospice, Primecare Pediatrics, Flournoy Cares Foundation, and FHS One.",
+      "source_url": "https://www.flournoyhealthsystems.org/",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    },
+    {
+      "id": "f4",
+      "category": "company",
+      "claim": "The family-owned business grew out of the founders' mother's living room in Milledgeville, GA, in 2007. It offers Medicaid personal care, hospice, pediatric services, and Structured Family Caregiving training.",
+      "source_url": "https://zeno.fm/podcast/mcknights-podcast/episodes/ceo-flournoy-is-on-mission-to-expand-hospital-at-home-to-medicaid-beneficiaries/",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    },
+    {
+      "id": "f5",
+      "category": "person",
+      "claim": "Faris Flournoy is CEO of Flournoy Health Systems and President of Primecare Home Care Services, Inc. He is a U.S. Air Force veteran.",
+      "source_url": "https://www.flournoyhealthsystems.org/our-team/",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    },
+    {
+      "id": "f6",
+      "category": "growth",
+      "claim": "Primecare Home Care Services was named to the 2026 Inc. 5000 (announced Aug 11) at No. 3,264, with 90% growth over three years.",
+      "source_url": "https://saportareport.com/georgias-flournoy-health-systems-company-lands-on-inc-5000-after-90-percent-growth/",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    },
+    {
+      "id": "f7",
+      "category": "company",
+      "claim": "The company employs more than 3,300 people.",
+      "source_url": "https://saportareport.com/georgias-flournoy-health-systems-company-lands-on-inc-5000-after-90-percent-growth/",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    },
+    {
+      "id": "f8",
+      "category": "growth",
+      "claim": "The company plans to expand its footprint and pursue acquisitions of other home care agencies.",
+      "source_url": "https://saportareport.com/georgias-flournoy-health-systems-company-lands-on-inc-5000-after-90-percent-growth/",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    },
+    {
+      "id": "f9",
+      "category": "growth",
+      "claim": "FHS posted an Atlanta-based Chief Technology Officer role (posted 2025-12-28, closed 2026-02-27, $220K-$240K). The CTO would partner with the CEO, COO, and clinical leaders, and work with the CEO and Growth Team on revenue goals.",
+      "source_url": "https://www.career.com/job/flournoy-health-systems-llc/chief-technology-officer/j202512271542171101983",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    },
+    {
+      "id": "f10",
+      "category": "company",
+      "claim": "The leadership page shows a Chief Technology Officer seat with no person named.",
+      "source_url": "https://www.flournoyhealthsystems.org/our-team/",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    },
+    {
+      "id": "f11",
+      "category": "person",
+      "claim": "Other executives listed: Melissa Parker (VP of Operations), Jennifer Cadd (VP of Finance and Human Resources), Michael Chester (Chief Legal Officer and Chief Compliance Officer). No COO or sales/growth executive is listed.",
+      "source_url": "https://www.flournoyhealthsystems.org/our-team/",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    },
+    {
+      "id": "f12",
+      "category": "signal",
+      "claim": "On a McKnight's Home Care podcast episode dated 2026-03-26, Faris Flournoy said he wants to prove to hospitals that home care can reliably support hospital-at-home for Medicaid beneficiaries.",
+      "source_url": "https://zeno.fm/podcast/mcknights-podcast/episodes/ceo-flournoy-is-on-mission-to-expand-hospital-at-home-to-medicaid-beneficiaries/",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    },
+    {
+      "id": "f13",
+      "category": "icp",
+      "claim": "Annual revenue is likely between $50M and $100M.",
+      "source_url": "https://seamless.ai/b/primecare-home-care-services-inc-210143190",
+      "retrieved": "2026-11-27",
+      "status": "assumed",
+      "reasoning": "No revenue figure is published. Seamless.ai estimates $50M-$100M, but that is an undated third-party estimate whose headcount (201-500) conflicts with the 3,300 reported by Saporta. Medicaid personal-care staff are often part-time and lower-billing, so 3,300 people is consistent with roughly $50M-$100M. It could also be above $100M. The Inc. 5000 profile (which shows a revenue band) returned 403.",
+      "provider": "public-web"
+    },
+    {
+      "id": "f14",
+      "category": "icp",
+      "claim": "The company is founder/family-led, with no outside PE or VC investor.",
+      "source_url": "https://saportareport.com/georgias-flournoy-health-systems-company-lands-on-inc-5000-after-90-percent-growth/",
+      "retrieved": "2026-11-27",
+      "status": "assumed",
+      "reasoning": "Saporta says brothers Joshua and Caleb Flournoy started the business, and the McKnight's page calls it family-owned. Faris Flournoy (CEO) joined after six years in the Air Force, so he may not be a co-founder himself. No investor announcements were found, but private ownership can't be fully confirmed from public pages.",
+      "provider": "public-web"
+    },
+    {
+      "id": "f15",
+      "category": "event_ownership",
+      "claim": "Faris Flournoy most likely owns the agenda for any leadership offsite or annual planning session.",
+      "source_url": null,
+      "retrieved": "2026-11-27",
+      "status": "assumed",
+      "reasoning": "No public mention of an offsite or kickoff was found. He is CEO of a family-owned company whose listed team is VP-level, with no COO or CRO, so planning decisions most likely sit with him.",
+      "provider": "public-web"
+    },
+    {
+      "id": "f16",
+      "category": "person",
+      "claim": "Faris Flournoy, quoted by Saporta Report: \"I don't believe in just sitting in the office and pounding the computer.\"",
+      "source_url": "https://saportareport.com/georgias-flournoy-health-systems-company-lands-on-inc-5000-after-90-percent-growth/",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    },
+    {
+      "id": "f17",
+      "category": "contact",
+      "claim": "No work email for Faris Flournoy is published. The company site has only contact forms and a phone number.",
+      "source_url": "https://www.flournoyhealthsystems.org/our-team/",
+      "retrieved": "2026-11-27",
+      "status": "verified",
+      "provider": "public-web"
+    }
+  ],
+
+  "contact": {
+    "work_email": null,
+    "email_status": "not_found",
+    "email_source": null
+  },
+
+  "drafts": {
+    "comment": {
+      "post_id": "p1",
+      "text": "Staying out of the office gets harder once a team passes 3,000 people, because the calendar fills up with internal meetings first. One habit I've seen hold up is putting field days on the calendar for every leader and treating them like board meetings. Has that carried down to your VPs as the company has grown?",
+      "uses_facts": ["f7", "f16"]
+    },
+    "dm": {
+      "text": "Faris, thanks for connecting. I read the Saporta piece on Primecare's Inc. 5000 listing: 90% growth, more than 3,300 people, and plans to acquire other home care agencies. In my experience, the hard part of that next stage is getting the leaders of each new agency to work from the same playbook as your core team. That's the kind of problem we help leadership teams work through at planning sessions. Is a 2027 planning session with your leadership team already on the calendar?",
+      "uses_facts": ["f6", "f7", "f8"]
+    },
+    "email": {
+      "subject": "Primecare's next acquisitions",
+      "text": "Hi Faris,\n\nI'm with Deacon James Growth Partners in Atlanta. We run hands-on workshops at leadership offsites and kickoffs, built around one real business problem, and then help the team follow through.\n\nSaporta Report wrote that FHS plans to acquire other home care agencies, and you've been building out your executive team. One idea: use your 2027 planning session to draft the first 90 days after an acquisition (who leads it, what changes, what stays the same), with your VPs and your newer executives in the room.\n\nWould that be worth a 20-minute conversation?\n\nBest,\n[Name]",
+      "uses_facts": ["f8", "f9", "f11"]
+    },
+    "email_vs_dm": "The DM is short and personal: it opens with the Inc. 5000 news and asks whether a planning session is on the calendar. The email assumes he may not have seen the DM, so it says in one line who Deacon James is and offers one concrete idea (a 90-day acquisition playbook drafted at the planning session) with a yes/no question. It uses the acquisition plan and executive build-out rather than repeating the growth figures. Both channels share one timeline in the app, and any reply or opt-out on either one stops all remaining steps.",
+    "nurture": [
+      {
+        "day": 4,
+        "channel": "linkedin",
+        "action": "Share one relevant idea tied to his hospital-at-home goal",
+        "text": "I listened to your McKnight's conversation about hospital-at-home for Medicaid patients. The case to hospitals seems to rest on reliability, which depends on every agency in your portfolio running the same way. That looks like the link between your hospital partnerships and the acquisition plan.",
+        "uses_facts": ["f12", "f3"]
+      },
+      {
+        "day": 8,
+        "channel": "email",
+        "action": "Short email (sends drafts.email; held unless a verified work email is found)",
+        "uses_facts": ["f8", "f9", "f11"]
+      },
+      {
+        "day": 15,
+        "channel": "linkedin",
+        "action": "Final short note",
+        "text": "Last note from me, Faris. With teams in Georgia and Indiana, getting everyone pulling the same way for 2027 is a big job. If a leadership session is on the calendar and an outside facilitator would help, I'm around. If not, all the best for the year.",
+        "uses_facts": ["f2"]
+      }
+    ],
+    "reply_plays": [
+      {
+        "type": "interested",
+        "next_step": "Offer two 20-minute slots next week and ask who else should join (for example, the VP of Operations).",
+        "draft": "Great. Would Tuesday at 10am or Thursday at 2pm next week work for 20 minutes? If Melissa or anyone else on the leadership team should be there, they're welcome."
+      },
+      {
+        "type": "not_now",
+        "next_step": "Ask when planning usually happens, set a reminder for about a month before, then stop.",
+        "draft": "Understood, thanks for saying so. When does your team usually do annual planning? I'll check back a few weeks before, and only then."
+      },
+      {
+        "type": "wrong_person",
+        "next_step": "Ask for the name of whoever runs leadership planning, thank him, then stop contacting Faris.",
+        "draft": "Thanks, Faris. Who on your team usually organizes leadership planning sessions? I'll reach out to them directly and won't keep filling your inbox."
+      },
+      {
+        "type": "question",
+        "next_step": "Answer the question in two or three sentences and offer a short call only if he wants more detail.",
+        "draft": "Good question. [Direct answer in 2-3 sentences.] Happy to go through how it would work for your team in 20 minutes, if that's useful."
+      },
+      {
+        "type": "opt_out",
+        "next_step": "Acknowledge, mark as opted out, and stop all contact on every channel.",
+        "draft": "Understood, Faris. I won't reach out again."
+      }
+    ]
+  },
+
+  "open_questions": [
+    "No real LinkedIn posts by Faris Flournoy were found. I searched site:linkedin.com/posts \"Faris Flournoy\" plus news and company-site searches, and the company site has no news or blog page. p1 is a MOCK post: find a real recent post before commenting, or drop the comment step.",
+    "LinkedIn profile URL not found through public search. Confirm it by hand before the blank invite is queued.",
+    "Revenue is not public. Seamless.ai estimates $50M-$100M (undated), but 3,300 staff could mean more than $100M. The Inc. 5000 profile (revenue band) returned 403; check it in a browser.",
+    "Founder status: Saporta says brothers Joshua and Caleb Flournoy started the business; Faris is CEO and joined after the Air Force. Confirm the family relationship and whether ownership is still fully family-held.",
+    "No work email is published. An enrichment tool (Clay, Apollo) would be needed to verify one; do not guess the address pattern. The email step will be held.",
+    "The CTO job post (Dec 2025) mentions a COO and a Growth Team, but the leadership page lists no COO, and the CTO seat shows no name. A Chief Growth Officer posting appeared in search but the page returned 404. If a COO or CGO has since been hired, they may co-own an offsite and could be a better second contact.",
+    "No opt-out or no-contact statement was found for Faris Flournoy or the company."
+  ]
+}
