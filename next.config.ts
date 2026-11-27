@@ -1,9 +1,8 @@
 import type { NextConfig } from "next";
 
+// Local-only app: data lives in JSON files and is read on every request,
+// so we keep the default (non-cached) rendering model.
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
   turbopack: {
     rules: {
       "*.css": {

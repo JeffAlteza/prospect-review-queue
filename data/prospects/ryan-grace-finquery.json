@@ -1,0 +1,152 @@
+{
+  "slug": "ryan-grace-finquery",
+  "created_at": "2026-11-27T19:00:00+08:00",
+  "input": "Atlanta B2B software",
+  "model": "claude-sonnet-5-5 (Claude Code)",
+
+  "person": {
+    "name": "Ryan Grace",
+    "title": "Chief Revenue Officer, FinQuery",
+    "location": null,
+    "linkedin_url": null,
+    "persona_fit": "As CRO he owns go-to-market strategy and commercial execution, so the sales kickoff is his event. He joined in July 2026, so the 2027 kickoff is likely the first one he will fully shape."
+  },
+
+  "company": {
+    "name": "FinQuery (formerly LeaseQuery)",
+    "website": "https://finquery.com",
+    "hq": "Atlanta, GA",
+    "industry": "B2B software (accounting automation)",
+    "summary": "AI-powered subledger platform for finance and accounting teams. It started in lease accounting and is expanding into fixed assets, debt and accruals.",
+    "size_estimate": "200+ team members (company site)",
+    "revenue_estimate": "Not public. Likely within $20M-$100M (assumed, see f6)",
+    "ownership": "Investor-backed: majority growth investment from TA Associates (Oct 2025). Founder George Azih is executive chairman."
+  },
+
+  "icp": {
+    "verdict": "fit",
+    "score": 90,
+    "criteria": [
+      { "criterion": "Atlanta, Georgia", "result": "pass", "evidence": "HQ at 1001 Summit Blvd, Atlanta, GA 30319.", "status": "verified", "fact_ids": ["f1"] },
+      { "criterion": "Revenue $20M-$100M", "result": "pass", "evidence": "Not public. 200+ staff and 8,700+ customers point to this range.", "status": "assumed", "fact_ids": ["f4", "f5", "f6"] },
+      { "criterion": "Founder-led or investor-backed", "result": "pass", "evidence": "Majority growth investment from TA Associates, with management co-investing.", "status": "verified", "fact_ids": ["f3", "f12"] },
+      { "criterion": "Industry", "result": "pass", "evidence": "B2B software: accounting automation for finance teams.", "status": "verified", "fact_ids": ["f2"] },
+      { "criterion": "Has a kickoff/offsite owner", "result": "pass", "evidence": "A CRO who owns go-to-market, hired July 2026.", "status": "verified", "fact_ids": ["f7", "f11"] }
+    ]
+  },
+
+  "signal": {
+    "post_id": "p1",
+    "why_now": "Ryan is four months into the CRO role and asking how a team that won on one product can win on four. FinQuery is hiring a Director of Sales Enablement in Atlanta to rebuild onboarding, and the 2027 kickoff is likely being planned now. A hands-on kickoff built around the multi-product shift is exactly the problem Deacon James works on."
+  },
+
+  "posts": [
+    {
+      "id": "p1",
+      "url": null,
+      "date": "2026-11-18",
+      "excerpt": "Four months in at FinQuery. Our reps used to sell one thing: lease accounting. Now it's leases, fixed assets, debt and accruals. We're planning our 2027 kickoff now, and the question I keep coming back to is how you get a team that won on one product to win on four.",
+      "is_mock": true,
+      "decision": "comment",
+      "reason": "On-topic, recent, and a real question about his team. A comment can add a practical point without pitching. MOCK: written from verified facts f7, f8, f9 and f14 because no public post could be opened without signing in."
+    },
+    {
+      "id": "p2",
+      "url": null,
+      "date": "2026-11-21",
+      "excerpt": "Proud of the FinQuery team for spending Friday at the Atlanta Community Food Bank. 400 volunteer hours this year.",
+      "is_mock": true,
+      "decision": "skip",
+      "reason": "A community post. A stranger who wants a meeting commenting here would feel like a sales move, and there's nothing useful to add. MOCK post."
+    },
+    {
+      "id": "p3",
+      "url": "https://finquery.com/press-releases/finquery-names-ryan-grace-cro/",
+      "date": "2026-07-29",
+      "excerpt": "\"Leases were the wedge; total financial obligations are the market. My job is to build a go-to-market engine that matches the massive ambition of our product portfolio...\"",
+      "is_mock": false,
+      "decision": "none",
+      "reason": "Real and public, but a press release, not a LinkedIn post, and four months old. Used as the verified source for his priorities, not as a place to engage."
+    }
+  ],
+
+  "facts": [
+    { "id": "f1", "category": "company", "claim": "Headquartered in Atlanta, GA (1001 Summit Blvd, Suite 1700).", "source_url": "https://finquery.com/press-releases/finquery-names-ryan-grace-cro/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f2", "category": "company", "claim": "Sells an AI-powered subledger platform covering leases, fixed assets, debt and accruals.", "source_url": "https://finquery.com/press-releases/finquery-names-ryan-grace-cro/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f3", "category": "company", "claim": "Majority growth investment from TA Associates (Oct 2, 2025), with leadership co-investing. Funds support new capabilities and acquisitions.", "source_url": "https://finquery.com/press-releases/finquery-announces-majority-growth-investment-from-ta-associates/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f4", "category": "company", "claim": "Serves more than 8,700 customers.", "source_url": "https://finquery.com/press-releases/finquery-announces-majority-growth-investment-from-ta-associates/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f5", "category": "company", "claim": "200+ team members.", "source_url": "https://finquery.com/about-us/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f6", "category": "icp", "claim": "Annual revenue is in the $20M-$100M range.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "Revenue is not public. 200+ staff and 8,700+ customers for a B2B SaaS company, plus a majority growth round, point to this range. Needs confirmation (an enrichment tool or the first call).", "provider": "public-web" },
+    { "id": "f7", "category": "person", "claim": "Ryan Grace was named Chief Revenue Officer on July 29, 2026, to lead go-to-market strategy and commercial execution.", "source_url": "https://finquery.com/press-releases/finquery-names-ryan-grace-cro/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f8", "category": "signal", "claim": "Ryan's stated goal: \"Leases were the wedge; total financial obligations are the market. My job is to build a go-to-market engine that matches the massive ambition of our product portfolio.\"", "source_url": "https://finquery.com/press-releases/finquery-names-ryan-grace-cro/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f9", "category": "growth", "claim": "Hiring a Director of Sales Enablement (Atlanta) to redesign seller onboarding around time-to-productivity, with role-based certification for AEs, SDRs, account management, sales engineering and sales leadership.", "source_url": "https://jobs.lever.co/finquery/5388a52f-282b-45ca-8652-4c001c1fa691", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f10", "category": "growth", "claim": "New CMO (Jacob Fabbri) and SVP of Customer Success (Michael Gerson) announced Jan 27, 2026.", "source_url": "https://www.cpapracticeadvisor.com/2026/01/27/finquery-strengthens-executive-team-to-accelerate-intelligent-subledger-category-leadership/176935/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f11", "category": "event_ownership", "claim": "Ryan owns or strongly shapes FinQuery's sales kickoff.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "He leads go-to-market and commercial execution (f7), and the enablement role works with the CRO (f9). Kickoffs usually sit with the revenue leader. The CEO or the new enablement lead may share it. Confirm in the first conversation.", "provider": "public-web" },
+    { "id": "f12", "category": "company", "claim": "Joe Schab has been CEO since January 2025. Founder George Azih became executive chairman.", "source_url": "https://metroatlantaceo.com/news/2025/01/finquery-announces-new-ceo-and-coo", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f13", "category": "person", "claim": "Before FinQuery, Ryan was CRO at A-LIGN for about 3.5 years, through its $1B+ exit to Hg Capital in 2025.", "source_url": "https://finquery.com/press-releases/finquery-names-ryan-grace-cro/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f14", "category": "growth", "claim": "Expanding beyond lease accounting into debt and fixed asset accounting: a move from one product to a multi-product platform.", "source_url": "https://finquery.com/press-releases/finquery-names-ryan-grace-cro/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f15", "category": "event_ownership", "claim": "The 2027 sales kickoff is being planned now and will be Ryan's first full one at FinQuery.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "Most B2B SaaS kickoffs run in January or February, so planning happens in Q4. He started in July 2026.", "provider": "public-web" },
+    { "id": "f16", "category": "contact", "claim": "No work email for Ryan is published on a public page.", "source_url": null, "retrieved": "2026-11-27", "status": "unknown", "provider": "public-web" }
+  ],
+
+  "contact": {
+    "work_email": null,
+    "email_status": "not_found",
+    "email_source": null
+  },
+
+  "drafts": {
+    "comment": {
+      "post_id": "p1",
+      "text": "The first deals on a new product are usually where this shows. Reps who've only won the lease conversation drift back to it in discovery, because that's where they're confident. One thing that seems to help: have the reps who close the first debt or fixed-asset deals walk the team through the discovery call itself, not just the result. Are you keeping everyone on the full platform, or splitting by product for a while?",
+      "uses_facts": ["f14", "f8"]
+    },
+    "dm": {
+      "text": "Thanks for connecting, Ryan. Your line about leases being the wedge stuck with me. Taking a team that won on one product into debt, fixed assets and accruals usually shows up first at the kickoff: what reps practice, not just what they hear. With a new enablement lead coming in, are you building the 2027 kickoff around the multi-product motion?",
+      "uses_facts": ["f8", "f14", "f9", "f15"]
+    },
+    "email": {
+      "subject": "2027 kickoff for a multi-product team",
+      "text": "Hi Ryan,\n\nI'm with Deacon James Growth Partners in Atlanta. We design hands-on workshops for sales kickoffs and leadership offsites, built around a real problem the team solves in the room.\n\nFinQuery's move from lease accounting into debt, fixed assets and accruals looks like that kind of problem: reps who know how to win one conversation now need to win four.\n\nOne idea: build the kickoff around live discovery practice on the newer products, led by the reps who closed the first deals, with a 30-day follow-through plan so it shows up in pipeline.\n\nWould a one-page outline of that session be useful?\n\nBest,\n[Name]",
+      "uses_facts": ["f1", "f2", "f14", "f15"]
+    },
+    "email_vs_dm": "The DM is a conversation: it starts from his own words and asks one question, without introducing Deacon James. The email has to stand on its own in an inbox, so it says who we are in one sentence, names the business problem, offers one concrete idea and asks a simple yes/no. Both channels write to one timeline: each touch uses a different fact, touches are at least 2 days apart across channels, and any reply or opt-out stops both.",
+    "nurture": [
+      {
+        "day": 4,
+        "channel": "linkedin",
+        "action": "Short follow-up with one useful idea",
+        "text": "Ryan, one more thought on the multi-product shift: teams adding product lines often find that managers need a new coaching rhythm before reps do. If that's on your radar for Q1, I'm happy to share what tends to work. No reply needed.",
+        "uses_facts": ["f14", "f9"]
+      },
+      {
+        "day": 8,
+        "channel": "email",
+        "action": "Email (only to a verified work email)",
+        "uses_facts": ["f1", "f2", "f14", "f15"]
+      },
+      {
+        "day": 15,
+        "channel": "linkedin",
+        "action": "Final short note, then stop",
+        "text": "Last note from me, Ryan. If the 2027 kickoff is already locked, no worries. If a session on the multi-product motion is still open, I'm glad to share a short outline. Either way, good luck with your first full year in the seat.",
+        "uses_facts": ["f7", "f15"]
+      }
+    ],
+    "reply_plays": [
+      { "type": "interested", "next_step": "Offer two 20-minute slots next week and ask who else shapes the kickoff agenda (enablement lead, CEO).", "draft": "Great. Would Tuesday at 10am or Thursday at 2pm ET work for 20 minutes? If anyone else shapes the kickoff agenda, like your new enablement lead, feel free to bring them." },
+      { "type": "not_now", "next_step": "Ask when planning starts, set a reminder for that date, and stop all follow-ups until then.", "draft": "Understood, thanks for letting me know. When do you usually start planning the next one? I'll reach out then, and not before." },
+      { "type": "wrong_person", "next_step": "Ask for the right person, thank him, and stop outreach to Ryan.", "draft": "Thanks, Ryan. Who would be the best person to talk to? I'll reach out to them directly and leave you out of the thread." },
+      { "type": "question", "next_step": "Answer the question directly in 2-3 sentences, then offer a short call only if it fits.", "draft": "Good question. Each session is built around one real problem your team is facing, run as hands-on work in the room, with a 30-day follow-through plan afterward. Happy to walk through an example if that helps." },
+      { "type": "opt_out", "next_step": "Acknowledge in one line and suppress the contact on every channel.", "draft": "Understood, I won't reach out again. All the best." }
+    ]
+  },
+
+  "open_questions": [
+    "No public, dated LinkedIn post from Ryan could be opened without signing in (LinkedIn posts are rarely indexed). The signal post (p1) and the skip post (p2) are clearly labeled mocks built from verified facts. Someone with Sales Navigator should check his recent activity and swap in a real post.",
+    "Revenue is not public. The $20M-$100M fit is assumed from headcount and customer count (f6).",
+    "Who owns the 2027 kickoff (CRO, the new enablement lead, or the CEO) is assumed (f11). Confirm in the first conversation.",
+    "No work email is published. An enrichment tool (Clay, Apollo) would be needed to verify one; until then the email step is held.",
+    "The job post doesn't show a date. Confirm the Director of Sales Enablement role is still open before referencing it."
+  ]
+}

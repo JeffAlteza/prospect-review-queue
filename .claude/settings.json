@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch",
+      "Read",
+      "Edit(./data/prospects/**)",
+      "Write(./data/prospects/**)",
+      "Bash(npm run validate:*)",
+      "Bash(curl -s -X POST http://localhost:3000/api/prospects/:*)"
+    ],
+    "deny": [
+      "Edit(./data/sim/**)",
+      "Write(./data/sim/**)"
+    ]
+  }
+}

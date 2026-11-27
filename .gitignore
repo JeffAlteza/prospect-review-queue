@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# simulation state (created by the app; reset any time)
+/data/sim/*.json
+
+# local Claude Code settings
+.claude/settings.local.json
+/data/runs/*
+!/data/runs/.gitkeep

@@ -1,26 +1,176 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/*
+ * Deacon James design tokens (see DESIGN.md).
+ * Source: deaconjames.com theme stylesheet, v1.0.8.
+ */
+@theme {
+  --color-navy: #050c21;
+  --color-navy-2: #0a132b;
+  --color-cream: #f5f3ee;
+  --color-moss: #71743f;
+  --color-moss-light: #a59e44;
+  --color-cognac: #c1440e;
+  --color-copy: #53555a;
+  --color-line: #050c2129;
+  --color-line-dark: #f5f3ee24;
+  --color-fog: #c9c6bc;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --font-serif: var(--font-newsreader), Georgia, serif;
+  --font-sans: var(--font-archivo), Arial, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --radius-dj: 4px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-cream);
+  color: var(--color-navy);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.55;
+  font-variation-settings: "wdth" 106;
+}
+
+h1,
+h2,
+h3,
+.serif {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+/* Italic emphasis in headings, as on the site */
+h1 em,
+h2 em,
+h3 em {
+  font-style: italic;
+  color: var(--color-moss);
+}
+.on-navy h1 em,
+.on-navy h2 em,
+.on-navy h3 em {
+  color: var(--color-moss-light);
+}
+
+.eyebrow {
+  font-size: 10.5px;
+  line-height: 1.5;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--color-moss);
+}
+.on-navy .eyebrow {
+  color: var(--color-fog);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--color-moss-light);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--color-moss-light);
+  color: var(--color-navy);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 7px 14px;
+  border-radius: var(--radius-dj);
+  font-size: 13px;
+  line-height: 1.2;
+  border: 1px solid var(--color-line);
+  background: transparent;
+  color: inherit;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+.btn:hover:not(:disabled) {
+  border-color: var(--color-navy);
+  transform: translateY(-1px);
+}
+.btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+.btn-primary {
+  background: var(--color-cognac);
+  border-color: var(--color-cognac);
+  color: #fff;
+}
+.btn-primary:hover:not(:disabled) {
+  background: var(--color-moss);
+  border-color: var(--color-moss);
+  transform: translateY(-2px);
+}
+.on-navy .btn {
+  border-color: var(--color-line-dark);
+  color: var(--color-cream);
+}
+.on-navy .btn:hover:not(:disabled) {
+  border-color: var(--color-cream);
+}
+.on-navy .btn.is-on {
+  background: var(--color-cream);
+  color: var(--color-navy);
+  border-color: var(--color-cream);
+}
+
+/* Fields */
+.field {
+  width: 100%;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-dj);
+  background: #fff;
+  padding: 8px 10px;
+  font-size: 14px;
+  color: var(--color-navy);
+}
+.on-navy .field {
+  background: var(--color-navy-2);
+  border-color: var(--color-line-dark);
+  color: var(--color-cream);
+}
+
+/* Load motion: one staggered fade-up */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.rise {
+  animation: rise 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.rise-1 { animation-delay: 0.05s; }
+.rise-2 { animation-delay: 0.15s; }
+.rise-3 { animation-delay: 0.25s; }
+.rise-4 { animation-delay: 0.35s; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }

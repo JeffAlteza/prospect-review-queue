@@ -1,0 +1,180 @@
+{
+  "slug": "eric-riddle-primerevenue",
+  "created_at": "2026-11-27T11:21:45Z",
+  "input": "Atlanta Software company",
+  "model": "claude-sonnet-5-5 (Claude Code)",
+
+  "person": {
+    "name": "Eric Riddle",
+    "title": "Chief Commercial Officer, PrimeRevenue",
+    "location": "Bonita Springs, Florida (works with the Atlanta HQ team)",
+    "linkedin_url": null,
+    "persona_fit": "As CCO, a role created in February 2026, he runs sales, marketing, funding and customer success, so the commercial kickoff sits with him. The 2027 kickoff will be the first one where all four teams plan the year under one leader."
+  },
+
+  "company": {
+    "name": "PrimeRevenue",
+    "website": "https://primerevenue.com",
+    "hq": "Atlanta, GA (600 Peachtree St NW)",
+    "industry": "B2B software (working capital and B2B payments platform)",
+    "summary": "A working capital and B2B payments platform: supply chain finance, on-time payments, selective receivables finance and dynamic discounting. It connects corporates and their suppliers with 100+ funding partners. Founded in 2003.",
+    "size_estimate": "Nearly 200 employees (company site)",
+    "revenue_estimate": "Not public. Data aggregators estimate $34M-$42M (assumed, see f4)",
+    "ownership": "Investor-backed: $80M round co-led by BBH Capital Partners and Battery Ventures (April 2015). Current ownership not confirmed (see f6)."
+  },
+
+  "icp": {
+    "verdict": "fit",
+    "score": 90,
+    "criteria": [
+      { "criterion": "Atlanta, Georgia", "result": "pass", "evidence": "HQ in Atlanta since at least 2020, with offices in London, Prague, Hong Kong and Melbourne.", "status": "verified", "fact_ids": ["f1", "f14"] },
+      { "criterion": "Revenue $20M-$100M", "result": "pass", "evidence": "Not public. Nearly 200 employees, and aggregators estimate $34M-$42M.", "status": "assumed", "fact_ids": ["f3", "f4"] },
+      { "criterion": "Founder-led or investor-backed", "result": "unclear", "evidence": "PE/VC-backed by BBH Capital Partners and Battery Ventures from 2015. No newer ownership news found, so current backing is not confirmed.", "status": "assumed", "fact_ids": ["f5", "f6"] },
+      { "criterion": "Industry", "result": "pass", "evidence": "SaaS-based working capital and B2B payments platform sold to corporates.", "status": "verified", "fact_ids": ["f2", "f18"] },
+      { "criterion": "Has a kickoff/offsite owner", "result": "pass", "evidence": "A CCO over sales, marketing, funding and customer success, reporting to CEO PJ Bain.", "status": "verified", "fact_ids": ["f7", "f8", "f9"] }
+    ]
+  },
+
+  "signal": {
+    "post_id": "p1",
+    "why_now": "Eric became PrimeRevenue's first Chief Commercial Officer in February 2026, which put sales, marketing, funding and customer success under one leader. In October the company announced it is bringing its trade finance instrument to Solana, a new story all four teams now have to tell clients. The 2027 kickoff is likely being planned now, and it is the first one for the combined commercial org. That is the kind of alignment event Deacon James designs."
+  },
+
+  "posts": [
+    {
+      "id": "p1",
+      "url": "https://www.prweb.com/releases/primerevenue-names-eric-riddle-chief-commercial-officer-302677535.html",
+      "date": "2026-02-03",
+      "excerpt": "Press release quote from Eric Riddle on being named CCO: \"It is the honor of my career to step into this role for PrimeRevenue.\" The new role oversees sales, marketing, funding and customer success.",
+      "is_mock": false,
+      "decision": "none",
+      "reason": "This is the trigger signal (a new combined commercial role), but it is a press release, so there is nowhere to comment. Use it in the DM and email instead."
+    },
+    {
+      "id": "p2",
+      "url": "https://www.prweb.com/releases/primerevenue-welcomes-back-eric-riddle-as-senior-vice-president-global-market-strategy-302512832.html",
+      "date": "2025-07-24",
+      "excerpt": "Press release quote from Eric Riddle on rejoining as SVP, Global Market Strategy: \"PrimeRevenue is in a prime position to lead in an evolving and exciting space.\"",
+      "is_mock": false,
+      "decision": "skip",
+      "reason": "Over a year old, superseded by the CCO appointment, and a general welcome-back statement. There is nothing to add, and engaging with it now would look like a sales move."
+    },
+    {
+      "id": "p3",
+      "url": null,
+      "date": "2026-10-27",
+      "excerpt": "MOCK: Proud of the team for bringing our Electronic Time Draft to Solana. Announcing it was the easy part. Now the work is helping clients and funding partners see what on-chain access means for them.",
+      "is_mock": true,
+      "decision": "comment",
+      "reason": "Mock post based on the verified October 26, 2026 Solana announcement (f12). It is the most recent topic, and a comment can add a real point about client adoption without any pitch. Replace it with a real post before commenting."
+    }
+  ],
+
+  "facts": [
+    { "id": "f1", "category": "company", "claim": "PrimeRevenue is headquartered in Atlanta, Georgia (moved to a new Atlanta HQ in 2020).", "source_url": "https://primerevenue.com/about-us/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f2", "category": "company", "claim": "PrimeRevenue describes itself as the global leader in working capital and B2B payment solutions: supply chain finance, on-time payments, selective receivables finance, and dynamic discounting.", "source_url": "https://primerevenue.com/about-us/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f3", "category": "company", "claim": "PrimeRevenue has nearly 200 employees.", "source_url": "https://primerevenue.com/about-us/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f4", "category": "icp", "claim": "Annual revenue is roughly $34M-$42M.", "source_url": "https://www.zippia.com/primerevenue-careers-1407372/revenue", "retrieved": "2026-11-27", "status": "assumed", "reasoning": "Modeled estimates from data aggregators (Zippia about $34M, LeadIQ about $35M, ZoomInfo about $42M), not company disclosures. A headcount near 200 for a SaaS-plus-payments business is consistent with this range.", "provider": "public-web" },
+    { "id": "f5", "category": "company", "claim": "In April 2015 PrimeRevenue closed an $80M financing round co-led by BBH Capital Partners and Battery Ventures, with management also investing.", "source_url": "https://www.globenewswire.com/news-release/2015/04/14/724153/34741/en/Trade-Finance-Leader-PrimeRevenue-Announces-80-Million-Investment-from-BBH-Capital-Partners-and-Battery-Ventures-to-Continue-Growth-and-New-Product-Innovation.html", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f6", "category": "company", "claim": "Current ownership (whether BBH and Battery still hold their stakes, or whether there has been a later recap) is not confirmed.", "source_url": null, "retrieved": "2026-11-27", "status": "unknown", "provider": "public-web" },
+    { "id": "f7", "category": "person", "claim": "PJ Bain is CEO of PrimeRevenue (appointed in 2009).", "source_url": "https://primerevenue.com/about-us/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f8", "category": "person", "claim": "On February 3, 2026, PrimeRevenue named Eric Riddle Chief Commercial Officer, a newly created position.", "source_url": "https://www.prweb.com/releases/primerevenue-names-eric-riddle-chief-commercial-officer-302677535.html", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f9", "category": "event_ownership", "claim": "As CCO, Riddle oversees the sales, marketing, funding and customer success teams and reports directly to CEO PJ Bain.", "source_url": "https://www.prweb.com/releases/primerevenue-names-eric-riddle-chief-commercial-officer-302677535.html", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f10", "category": "person", "claim": "Riddle rejoined PrimeRevenue in July 2025 as SVP, Global Market Strategy. He was previously on its leadership team from 2009 to 2014 and has held roles at Kyriba, Edenred Pay and Mastercard.", "source_url": "https://www.prweb.com/releases/primerevenue-welcomes-back-eric-riddle-as-senior-vice-president-global-market-strategy-302512832.html", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f11", "category": "person", "claim": "Riddle is based in Bonita Springs, Florida, and works with the Atlanta staff and key global markets.", "source_url": "https://www.prweb.com/releases/primerevenue-names-eric-riddle-chief-commercial-officer-302677535.html", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f12", "category": "signal", "claim": "On October 26, 2026, PrimeRevenue announced it is tokenizing its patented Electronic Time Draft (ETD) on Solana, to connect funding partners to on-chain capital markets.", "source_url": "https://primerevenue.com/resources/news/primerevenue-brings-trade-finance-assets-to-solana-expanding-access-to-on-chain-capital-markets/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f13", "category": "growth", "claim": "PrimeRevenue cites 50,000 companies, over 100 funding partners, and more than $300B in annual payment transactions.", "source_url": "https://primerevenue.com/resources/news/primerevenue-brings-trade-finance-assets-to-solana-expanding-access-to-on-chain-capital-markets/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f14", "category": "company", "claim": "PrimeRevenue has offices in London, Prague, Hong Kong and Melbourne in addition to its Atlanta HQ.", "source_url": "https://www.prweb.com/releases/primerevenue-names-eric-riddle-chief-commercial-officer-302677535.html", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f15", "category": "event_ownership", "claim": "Riddle likely owns or co-owns planning for the 2027 commercial kickoff.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "He runs all four client-facing teams (f9), and the role was created to align them. No public statement about a kickoff or offsite was found, and the CEO or marketing may own the event logistics.", "provider": "public-web" },
+    { "id": "f16", "category": "growth", "claim": "PrimeRevenue was named a finalist for Best Trade or Supply Chain Finance Platform in Global Trade Review's 2026 Leaders in Trade Awards.", "source_url": "https://primerevenue.com/resources/news/trade-finance-finalist-2026/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f17", "category": "contact", "claim": "No published work email for Eric Riddle was found on a public page.", "source_url": null, "retrieved": "2026-11-27", "status": "unknown", "provider": "public-web" },
+    { "id": "f18", "category": "icp", "claim": "PrimeRevenue's own 2015 release describes it as a provider of SaaS-based working capital finance solutions.", "source_url": "https://www.globenewswire.com/news-release/2015/04/14/724153/34741/en/Trade-Finance-Leader-PrimeRevenue-Announces-80-Million-Investment-from-BBH-Capital-Partners-and-Battery-Ventures-to-Continue-Growth-and-New-Product-Innovation.html", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" }
+  ],
+
+  "contact": {
+    "work_email": null,
+    "email_status": "not_found",
+    "email_source": null
+  },
+
+  "drafts": {
+    "comment": {
+      "post_id": "p3",
+      "text": "The first ten client conversations are usually where something like this gets decided. A treasury team will ask what changes for them on day one, and the answer has to sound the same from sales, funding and customer success. Are you starting with funding partners or with corporates?",
+      "uses_facts": ["f12"]
+    },
+    "dm": {
+      "text": "Thanks for connecting, Eric. I saw that the CCO role brought sales, marketing, funding and customer success under one leader this year. With the Solana ETD news now out, all four teams have a new story to tell clients. The 2027 kickoff is probably the first time they plan the year together, and that's often where teams either land on one story or keep four. Is that something you're shaping for January?",
+      "uses_facts": ["f9", "f12"]
+    },
+    "email": {
+      "subject": "First kickoff for the combined commercial team",
+      "text": "Hi Eric,\n\nI'm with Deacon James Growth Partners in Atlanta. We design hands-on workshops for sales kickoffs and leadership offsites, built around a real problem the team solves in the room.\n\nPrimeRevenue's 2027 kickoff looks like a good fit for that: it's the first year sales, marketing, funding and customer success plan together under your role.\n\nOne idea: a session where those four teams map one real client's path, from first call to funded invoice, and agree on the handoffs that slow it down. Then a 30-day follow-through so it shows up in the pipeline.\n\nWould a one-page outline of that session be useful?\n\nBest,\n[Name]",
+      "uses_facts": ["f8", "f9", "f1"]
+    },
+    "email_vs_dm": "The email says who Deacon James is in one sentence and offers one concrete session idea, because a cold inbox needs more context than a DM sent after a connection is accepted. The DM stays shorter and opens on the merged role and the Solana news, with no offer at all. Both run on one timeline: the email does not repeat the Solana point, and any reply or opt-out on either channel stops all remaining steps.",
+    "nurture": [
+      {
+        "day": 4,
+        "channel": "linkedin",
+        "action": "Share one relevant idea",
+        "text": "Eric, one thing I've seen work when sales and customer success start planning together: each team brings the three client questions they heard most this year, and the kickoff starts there instead of with slides. Thought it might be useful as you plan 2027. No reply needed.",
+        "uses_facts": ["f9"]
+      },
+      {
+        "day": 8,
+        "channel": "email",
+        "action": "Short email (sends drafts.email; held until a work email is verified)",
+        "uses_facts": ["f8", "f9"]
+      },
+      {
+        "day": 15,
+        "channel": "linkedin",
+        "action": "Final short note",
+        "text": "Last note from me, Eric. With commercial teams across Atlanta, London, Prague, Hong Kong and Melbourne, I'd guess getting everyone in one room happens once a year at most. If someone else owns kickoff planning, I'm glad to be pointed their way. Otherwise I'll leave it here.",
+        "uses_facts": ["f14"]
+      }
+    ],
+    "reply_plays": [
+      {
+        "type": "interested",
+        "next_step": "Offer two 20-minute slots next week and ask who else should join (for example, the head of marketing or customer success).",
+        "draft": "Glad to hear it, Eric. Would Tuesday at 10am or Thursday at 2pm ET work for 20 minutes? If someone else is planning the kickoff with you, they're welcome to join."
+      },
+      {
+        "type": "not_now",
+        "next_step": "Ask when planning starts, set a reminder for that month, and pause.",
+        "draft": "Understood, thanks for the reply. When does planning for next year's kickoff usually start? I'll check back then and not before."
+      },
+      {
+        "type": "wrong_person",
+        "next_step": "Ask for the name of the person who owns the kickoff or offsite, then stop contacting Eric.",
+        "draft": "Thanks, Eric, that helps. Who on your team owns kickoff planning? I'll reach out to them directly and leave you out of it."
+      },
+      {
+        "type": "question",
+        "next_step": "Answer the question in two or three sentences, then offer a short call only if it fits.",
+        "draft": "Good question. [Answer in two or three plain sentences.] If it's easier to talk it through, I'm happy to do 15 minutes. Otherwise this thread works."
+      },
+      {
+        "type": "opt_out",
+        "next_step": "Acknowledge, mark as opted out, and stop all contact on every channel.",
+        "draft": "Understood, Eric. I won't reach out again."
+      }
+    ]
+  },
+
+  "open_questions": [
+    "No public LinkedIn posts from Eric Riddle were found. I searched site:linkedin.com/posts \"Eric Riddle\" PrimeRevenue and looked for 2026 interviews, podcasts and webinars, with no results. p3 is a MOCK post based on the real Solana announcement (f12). Find a real recent post before commenting, or skip the comment step.",
+    "The signal (p1) is a February 2026 press release, about 10 months old. The why-now case rests on the first kickoff for the combined org plus the October 2026 Solana news. Check whether a fresher signal exists.",
+    "Ownership: the only public backing found is the 2015 BBH Capital Partners and Battery Ventures round. Confirm current investors (company site, PitchBook, Mergr) before relying on 'investor-backed' in any message.",
+    "Revenue ($34M-$42M) comes only from aggregator estimates. Treat it as unverified.",
+    "Event ownership is assumed (f15). Riddle is based in Florida. CEO PJ Bain or marketing may own the kickoff or offsite. Consider PJ Bain as a second contact.",
+    "No work email was published. An enrichment tool (Clay, Apollo) would be needed to find and verify one. The app will hold the email step until then.",
+    "Customer counts conflict: the about-us page says 'more than 30,000 companies' and the October 2026 release says 50,000. Neither number is used in the drafts.",
+    "The careers site (careers.primerevenue.com) returned 403, so current hiring (for example, sales or enablement roles) could not be checked.",
+    "Industry fit: PrimeRevenue is a SaaS platform but also earns from financing flows (fintech). Confirm Deacon James counts it as B2B software.",
+    "Riddle's LinkedIn profile URL was not confirmed from a public page, so linkedin_url is null.",
+    "No opt-out or do-not-contact statement was found."
+  ]
+}

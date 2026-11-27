@@ -1,0 +1,156 @@
+{
+  "slug": "tom-visotsky-chroniccareiq",
+  "created_at": "2026-11-27T16:17:18+08:00",
+  "input": "Atlanta healthcare services",
+  "model": "claude-sonnet-5-5 (Claude Code)",
+
+  "person": {
+    "name": "Tom Visotsky",
+    "title": "Chief Revenue Officer, ChronicCareIQ",
+    "location": null,
+    "linkedin_url": "https://www.linkedin.com/in/tomvisotsky/",
+    "persona_fit": "As CRO he leads revenue strategy, the sales organization, partnerships and go-to-market execution, so the sales kickoff is his event. He started on August 12, 2026, so the 2027 kickoff is likely the first one he will fully shape, alongside a COO who was promoted on November 3."
+  },
+
+  "company": {
+    "name": "ChronicCareIQ",
+    "website": "https://www.chroniccareiq.com",
+    "hq": "Alpharetta, GA (Atlanta metro)",
+    "industry": "B2B software for healthcare providers (chronic care management)",
+    "summary": "Care management software for high-volume Medicare practices. One platform runs CCM, RPM, RTM, PCM, BHI/CoCM, TCM, APCM and CPM programs, and automates the reimbursement workflow.",
+    "size_estimate": "Not published. 4-person executive team; 7 open roles in Alpharetta (Nov 2026).",
+    "revenue_estimate": "Not public. Company says it doubles revenue year over year; whether it is above $20M is unclear (see f7).",
+    "ownership": "Founder-led and investor-backed: co-founder Matt Ethington is CEO; growth investment from M-One Capital (Sept 2025)."
+  },
+
+  "icp": {
+    "verdict": "fit",
+    "score": 90,
+    "criteria": [
+      { "criterion": "Atlanta, Georgia", "result": "pass", "evidence": "Headquartered in Alpharetta, GA; ranked No. 71 in the Atlanta-Sandy Springs-Roswell metro on the 2026 Inc. 5000.", "status": "verified", "fact_ids": ["f1", "f5"] },
+      { "criterion": "Revenue $20M-$100M", "result": "unclear", "evidence": "Revenue is not public. The company reports doubling revenue year over year and three straight Inc. 5000 listings, but it may still be below $20M.", "status": "assumed", "fact_ids": ["f6", "f7", "f16"] },
+      { "criterion": "Founder-led or investor-backed", "result": "pass", "evidence": "Co-founder Matt Ethington is CEO, and M-One Capital invested in September 2025.", "status": "verified", "fact_ids": ["f3", "f4"] },
+      { "criterion": "Industry", "result": "pass", "evidence": "B2B software sold to Medicare medical practices (care management). Fits the B2B software bucket; it is healthcare-adjacent rather than a care provider.", "status": "verified", "fact_ids": ["f2"] },
+      { "criterion": "Has a kickoff/offsite owner", "result": "pass", "evidence": "A CRO who leads the sales organization and go-to-market, hired August 2026.", "status": "verified", "fact_ids": ["f8", "f13"] }
+    ]
+  },
+
+  "signal": {
+    "post_id": "p1",
+    "why_now": "Tom is three months into the CRO role, and on November 3 the company promoted Fahad Saleem to COO to run implementation, customer success and support. ChronicCareIQ only delivers value once a practice is live and enrolling patients, so the seam between sales and implementation is now owned by two new leaders heading into 2027 planning. A hands-on kickoff session built around that handoff is exactly the kind of real business problem Deacon James works on."
+  },
+
+  "posts": [
+    {
+      "id": "p1",
+      "url": null,
+      "date": "2026-11-20",
+      "excerpt": "Three months in at ChronicCareIQ. The thing I keep coming back to: signing a practice isn't the win. The win is when that practice is live and patients are enrolled. With Fahad now leading operations, we're planning 2027 so sales and implementation work from one plan instead of a handoff. How do other revenue leaders close that gap?",
+      "is_mock": true,
+      "decision": "comment",
+      "reason": "On-topic, recent, and a real question about his team. A comment can add a practical point without pitching. MOCK: written from verified facts f8, f10 and f11 because no public post by Tom could be opened without signing in."
+    },
+    {
+      "id": "p2",
+      "url": "https://www.webull.com/news/15859764524456960",
+      "date": "2026-11-03",
+      "excerpt": "ChronicCareIQ Promotes Fahad Saleem to Chief Operating Officer. He will lead day-to-day operations, including customer success, implementation, and support, and oversee the launch of a standalone product and innovation division.",
+      "is_mock": false,
+      "decision": "skip",
+      "reason": "A promotion announcement about a colleague. A stranger congratulating here adds nothing and would read as a sales move. Used as verified context (f10, f11) instead."
+    },
+    {
+      "id": "p3",
+      "url": "https://www.chroniccareiq.com/news/chroniccareiq-appoints-tom-visotsky-as-chief-revenue-officer/",
+      "date": "2026-08-12",
+      "excerpt": "ChronicCareIQ appoints Tom Visotsky as Chief Revenue Officer. He \"will lead ChronicCareIQ's revenue strategy, sales organization, strategic partnerships, and go-to-market execution.\"",
+      "is_mock": false,
+      "decision": "none",
+      "reason": "Real and public, but a company press release, not a post, and three months old. It also centers on his personal health history, which is not something to reference. Used as the verified source for his role."
+    }
+  ],
+
+  "facts": [
+    { "id": "f1", "category": "company", "claim": "Headquartered in Alpharetta, Georgia.", "source_url": "https://www.chroniccareiq.com/news/chroniccareiq-partners-with-m-one-capital/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f2", "category": "company", "claim": "Sells chronic care management software for high-volume Medicare practices, covering CCM, RPM, RTM, PCM, BHI/CoCM, TCM, APCM and CPM programs in one platform.", "source_url": "https://www.chroniccareiq.com/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f3", "category": "company", "claim": "Matt Ethington is the company's founder and CEO (founded 2015 per press releases; the About page says 2014).", "source_url": "https://www.webull.com/news/15859764524456960", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f4", "category": "company", "claim": "M-One Capital (Omaha, formerly McCarthy Capital) invested in September 2025 from its Emerging Growth strategy, to fund product development and sales and marketing.", "source_url": "https://www.chroniccareiq.com/news/chroniccareiq-partners-with-m-one-capital/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f5", "category": "growth", "claim": "Ranked No. 1,714 on the 2026 Inc. 5000 (third consecutive year), No. 77 in Georgia and No. 71 in the Atlanta metro.", "source_url": "https://www.chroniccareiq.com/news/chroniccareiq-named-to-inc-5000-for-third-consecutive-year/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f6", "category": "growth", "claim": "The company says it has continued to double revenue year over year (2025 Inc. 5000 release; self-reported, no dollar figure).", "source_url": "https://www.chroniccareiq.com/news/chroniccareiq-earns-spot-on-inc-5000-list-for-second-consecutive-year/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f7", "category": "icp", "claim": "Annual revenue is near the low end of the $20M-$100M range, and may be below it.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "No revenue figure is public and the Inc. profile (which shows a revenue band) returned 403. Self-reported doubling of revenue, three Inc. 5000 listings, 300,000+ enrolled patients and a growth-equity round suggest a scaling company, but a 7-role hiring page and 4-person exec team also fit a company under $20M. Confirm with an enrichment tool or on the first call.", "provider": "public-web" },
+    { "id": "f8", "category": "person", "claim": "Tom Visotsky was appointed Chief Revenue Officer on August 12, 2026, to lead revenue strategy, the sales organization, strategic partnerships and go-to-market execution.", "source_url": "https://www.chroniccareiq.com/news/chroniccareiq-appoints-tom-visotsky-as-chief-revenue-officer/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f9", "category": "person", "claim": "Before ChronicCareIQ, Tom was CRO at Health Gorilla, with earlier roles at MedAllies, Kno2, HCS, Cerner and The Advisory Board Company (20+ years in healthcare technology sales).", "source_url": "https://www.chroniccareiq.com/news/chroniccareiq-appoints-tom-visotsky-as-chief-revenue-officer/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f10", "category": "growth", "claim": "Fahad Saleem was promoted to COO on November 3, 2026, to lead customer success, implementation and support, and to oversee a new standalone product and innovation division.", "source_url": "https://www.webull.com/news/15859764524456960", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f11", "category": "signal", "claim": "CEO Matt Ethington, in the COO announcement: \"Our mission is to relieve suffering, and that only happens when a practice is live, supported, and seeing results.\"", "source_url": "https://www.webull.com/news/15859764524456960", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f12", "category": "growth", "claim": "Open roles include Director - Strategic Accounts (Healthcare SaaS) and Implementation Manager, both in Alpharetta (7 open roles in total).", "source_url": "https://www.chroniccareiq.com/careers/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f13", "category": "event_ownership", "claim": "Tom owns or strongly shapes ChronicCareIQ's sales kickoff.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "He leads the sales organization and go-to-market (f8), and sales kickoffs usually sit with the revenue leader. In a founder-led company of this size, the CEO may own any all-company offsite. Confirm in the first conversation.", "provider": "public-web" },
+    { "id": "f14", "category": "event_ownership", "claim": "2027 kickoff planning is happening now, and it will be the first under the new CRO and COO.", "source_url": null, "retrieved": "2026-11-27", "status": "assumed", "reasoning": "Most B2B software kickoffs run in January or February, so planning happens in Q4. Tom started in August 2026 and Fahad became COO in November 2026.", "provider": "public-web" },
+    { "id": "f15", "category": "company", "claim": "The leadership page lists four executives: Matt Ethington (President & CEO), Venkat Gogulamudi (CTO), Tom Visotsky (CRO) and Fahad Saleem (COO).", "source_url": "https://chroniccareiq.com/about", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f16", "category": "company", "claim": "As of September 2025, physicians using ChronicCareIQ had enrolled over 300,000 patients and generated more than $242 million in supplemental reimbursements (customer reimbursement, not company revenue).", "source_url": "https://www.chroniccareiq.com/news/chroniccareiq-partners-with-m-one-capital/", "retrieved": "2026-11-27", "status": "verified", "provider": "public-web" },
+    { "id": "f17", "category": "contact", "claim": "No work email for Tom is published on a public page. Only a general media contact appears in press releases.", "source_url": null, "retrieved": "2026-11-27", "status": "unknown", "provider": "public-web" }
+  ],
+
+  "contact": {
+    "work_email": null,
+    "email_status": "not_found",
+    "email_source": null
+  },
+
+  "drafts": {
+    "comment": {
+      "post_id": "p1",
+      "text": "The gap usually shows up in the first 60 days after signing, when a practice has bought the program but hasn't enrolled patients yet. One thing that seems to help: reps and implementation leads review a few recent go-lives together and agree on what a ready practice looks like before the contract is signed. Are you measuring the sales team on signed practices or on practices that go live?",
+      "uses_facts": ["f2", "f8", "f10"]
+    },
+    "dm": {
+      "text": "Thanks for connecting, Tom. Matt's line in the COO announcement stuck with me: the mission only happens when a practice is live, supported and seeing results. With you leading revenue and Fahad now running implementation and support, the 2027 kickoff looks like a natural place to get both teams working from one definition of a won customer. Is that something you're planning to build the kickoff around?",
+      "uses_facts": ["f11", "f8", "f10", "f14"]
+    },
+    "email": {
+      "subject": "Sales and go-live at the 2027 kickoff",
+      "text": "Hi Tom,\n\nI'm with Deacon James Growth Partners in Atlanta. We design hands-on workshops for sales kickoffs and leadership offsites, built around one real problem the team works on in the room.\n\nChronicCareIQ added a new CRO and a new COO this year. For a company whose value shows up only when a practice is live and enrolling patients, the handoff from signature to go-live looks like that kind of problem.\n\nOne idea: a joint session at your 2027 kickoff where sales and implementation map three recent deals from signature to first enrolled patient, then leave with a 30-day plan.\n\nWould a one-page outline be useful?\n\nBest,\n[Name]",
+      "uses_facts": ["f1", "f2", "f8", "f10", "f14"]
+    },
+    "email_vs_dm": "The DM is a conversation: it starts from the CEO's own words and asks one question, without introducing Deacon James. The email has to stand on its own in an inbox, so it says who we are in one sentence, names the sale-to-go-live problem, offers one concrete session idea and asks a simple yes/no. Both channels write to one timeline: each touch uses a different fact, touches are at least 2 days apart across channels, and any reply or opt-out stops both.",
+    "nurture": [
+      {
+        "day": 4,
+        "channel": "linkedin",
+        "action": "Short follow-up with one useful idea",
+        "text": "Tom, one more thought. I saw ChronicCareIQ is hiring a Director of Strategic Accounts. When a team starts selling to larger groups, the kickoff is often the first place reps practice a longer sale with more people in the room. If that's on your list for Q1, I'm happy to share what tends to work. No reply needed.",
+        "uses_facts": ["f12"]
+      },
+      {
+        "day": 8,
+        "channel": "email",
+        "action": "Email (only to a verified work email)",
+        "uses_facts": ["f1", "f2", "f8", "f10", "f14"]
+      },
+      {
+        "day": 15,
+        "channel": "linkedin",
+        "action": "Final short note, then stop",
+        "text": "Last note from me, Tom. If the 2027 kickoff is already set, no worries. If a session on the handoff from sale to go-live is still open, I'm glad to send a short outline. Either way, congrats on a third straight Inc. 5000 year.",
+        "uses_facts": ["f5", "f14"]
+      }
+    ],
+    "reply_plays": [
+      { "type": "interested", "next_step": "Offer two 20-minute slots next week and ask whether Fahad or Matt should join, since the session spans sales and implementation.", "draft": "Great. Would Tuesday at 10am or Thursday at 2pm ET work for 20 minutes? Since this touches implementation too, feel free to bring Fahad if that helps." },
+      { "type": "not_now", "next_step": "Ask when kickoff planning starts, set a reminder for that date, and stop all follow-ups until then.", "draft": "Understood, thanks for letting me know. When do you usually start planning the next one? I'll reach out then, and not before." },
+      { "type": "wrong_person", "next_step": "Ask who owns the kickoff or offsite (likely Matt Ethington or Fahad Saleem), thank him, and stop outreach to Tom.", "draft": "Thanks, Tom. Who would be the best person to talk to about the kickoff? I'll reach out to them directly and leave you out of the thread." },
+      { "type": "question", "next_step": "Answer the question directly in 2-3 sentences, then offer a short call only if it fits.", "draft": "Good question. Each session is built around one real problem your team is facing, worked on hands-on in the room, with a 30-day follow-through plan afterward. Happy to walk through an example if that helps." },
+      { "type": "opt_out", "next_step": "Acknowledge in one line and suppress the contact on every channel.", "draft": "Understood, I won't reach out again. All the best." }
+    ]
+  },
+
+  "open_questions": [
+    "Industry fit: the input asked for healthcare services. ChronicCareIQ is B2B software sold to medical practices, so it passes on the ICP's B2B software bucket, not as a care provider. Two pure healthcare-services alternates were checked but had no fresh public signal: Coker Group (Alpharetta healthcare advisory, Trinity Hunt Partners majority investment 2024; CEO listed as Josh Nazarian on CB Insights, unconfirmed) and CPS Infusion (Kennesaw, physician-founded, 7 Atlanta infusion centers, Seven Hills Capital investment Sept 2025; one source names Marcus Crawford as founder/CEO, unconfirmed).",
+    "No public, dated LinkedIn post from Tom could be opened without signing in. Searched site:linkedin.com/posts with his name and company, plus podcast/interview searches for Tom and Matt Ethington (Matt's podcast appearances are undated). The comment post (p1) is a clearly labeled mock built from verified facts. Someone with Sales Navigator should check his recent activity and swap in a real post.",
+    "Revenue is the weakest ICP criterion (f7). The Inc. 5000 profile, which shows a revenue band, returned 403. Confirm revenue is $20M+ before investing more effort.",
+    "Tom's appointment release discusses his personal health history (kidney transplant). The drafts deliberately avoid it. Do not reference it in outreach.",
+    "Who owns the 2027 kickoff (CRO, or the founder-CEO for an all-company offsite) is assumed (f13). Matt Ethington is the secondary contact if Tom redirects.",
+    "No work email is published. An enrichment tool (Clay, Apollo) would be needed to verify one; until then the email step is held.",
+    "Sources conflict on small details: HQ is Alpharetta in the company boilerplate but press datelines say Atlanta; founding year is 2015 in releases and 2014 on the About page. The COO release was read on a Webull reprint of the PR Newswire release.",
+    "Job posts show no dates. Confirm the Director - Strategic Accounts role is still open before the day-4 note references it."
+  ]
+}
