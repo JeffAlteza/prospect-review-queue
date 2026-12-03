@@ -121,7 +121,7 @@ export default function Home() {
       </section>
 
       <main className="mx-auto w-full max-w-6xl flex-1 px-6 py-12">
-        <div className="grid gap-12 lg:grid-cols-[1fr_1.15fr]">
+        <div className="grid gap-12 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)]">
           {/* New prospect */}
           <section className="rise rise-3">
             <p className="eyebrow">Step one</p>
